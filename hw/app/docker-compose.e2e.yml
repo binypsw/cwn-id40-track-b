@@ -1,0 +1,25 @@
+# Playwright E2E runner (ใช้ร่วมกับ docker-compose.yml) · ดู hw/test/e2e/run.sh
+#   cd hw/app && WEB_PORT=3450 docker compose -p voc40b -f docker-compose.yml -f docker-compose.e2e.yml run --rm e2e
+# เว็บต้องเปิดอยู่แล้วที่ host.docker.internal:3450 (Docker Desktop)
+services:
+  e2e:
+    build: ../test/e2e
+    image: voc40b-e2e
+    profiles: ["e2e"]
+    working_dir: /e2e/src
+    environment:
+      BASE_URL: ${E2E_BASE_URL:-http://host.docker.internal:3450}
+      TEST_KEY: ${TEST_KEY:-hw-test-key}
+      E2E_OUT: /out
+      E2E_JSON: ${E2E_JSON:-results.json}
+      FAILOVER: ${FAILOVER:-0}
+      NGINX_LOG: /app-logs/nginx_access.log
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ../test/e2e:/e2e/src
+      - ${E2E_OUT_HOST:-../test/e2e/.out}:/out
+      - ${GIF_HOST:-../evidence/gif}:/evidence/gif
+      - ../test:/hw-test
+      - ./logs:/app-logs:ro
+    depends_on: []

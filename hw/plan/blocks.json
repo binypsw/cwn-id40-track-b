@@ -1,0 +1,158 @@
+[
+  {
+    "id": "B01",
+    "title": "วางแผนบล็อกและ DAG (PLAN.md)",
+    "size": "S",
+    "depends_on": [],
+    "skill": "pstack:architect",
+    "output": "plan/PLAN.md · plan/blocks.json",
+    "done": true
+  },
+  {
+    "id": "B02",
+    "title": "lib บริสุทธิ์: rules (R1-R4 G7 G9 G10) · confidence · lines (G1-G3)",
+    "size": "M",
+    "depends_on": [
+      "B01"
+    ],
+    "skill": "mattpocock-skills:tdd",
+    "output": "app/web/lib/rules.js · confidence.js · lines.js",
+    "done": true
+  },
+  {
+    "id": "B03",
+    "title": "DB Outbox + Dispatcher (G4 G5 G6 sweeper)",
+    "size": "L",
+    "depends_on": [
+      "B02"
+    ],
+    "skill": "pstack:architect",
+    "output": "app/web/lib/schema.js · dispatcher.js · batches.js",
+    "done": true
+  },
+  {
+    "id": "B04",
+    "title": "API + auth + RBAC (G8 G12 test API)",
+    "size": "M",
+    "depends_on": [
+      "B02",
+      "B03"
+    ],
+    "skill": "mattpocock-skills:tdd",
+    "output": "app/web/app/api/** · lib/auth.js",
+    "done": true
+  },
+  {
+    "id": "B05",
+    "title": "UI ทุกหน้า + data-testid + build-stamp",
+    "size": "M",
+    "depends_on": [
+      "B04"
+    ],
+    "skill": "pstack:architect",
+    "output": "app/web/app/** (login submit results report telemetry)",
+    "done": true
+  },
+  {
+    "id": "B06",
+    "title": "mock-ai + NGINX (least_conn · failover · Bearer) + docker compose",
+    "size": "M",
+    "depends_on": [
+      "B01"
+    ],
+    "skill": "run",
+    "output": "app/mock-ai · app/nginx · app/docker-compose.yml",
+    "done": true
+  },
+  {
+    "id": "B07",
+    "title": "unit test + smoke test บน stack จริง",
+    "size": "M",
+    "depends_on": [
+      "B05",
+      "B06"
+    ],
+    "skill": "run",
+    "output": "test/rules-explain.test.mjs · test/smoke.mjs",
+    "done": true
+  },
+  {
+    "id": "B08",
+    "title": "review โค้ดเว็บและกติกา (ตรวจค่าขอบ · race G6/G4 · ความปลอดภัย)",
+    "size": "M",
+    "depends_on": [
+      "B07"
+    ],
+    "skill": "mattpocock-skills:code-review",
+    "output": "test/CHARTERS · PLAN-REVIEW (ยังไม่ได้ทำ)",
+    "done": false
+  },
+  {
+    "id": "B09",
+    "title": "ร่างสคริปต์ GPU: train · serve · eval · metrics · loadgen (ยังไม่รันบน GPU)",
+    "size": "L",
+    "depends_on": [
+      "B01"
+    ],
+    "skill": "mattpocock-skills:tdd",
+    "output": "app/ai/** (py_compile + test_metrics ผ่าน)",
+    "done": true
+  },
+  {
+    "id": "B10",
+    "title": "เทรน LoRA บน GPU เช่า (≤ 60 นาที) + COMPARE.md",
+    "size": "L",
+    "depends_on": [
+      "B09"
+    ],
+    "skill": "run",
+    "output": "results/train/* · adapter.tar.gz",
+    "done": false
+  },
+  {
+    "id": "B11",
+    "title": "เปิด vLLM 2 GPU + NGINX · วัดคุณภาพ baseline/trained บน hidden_eval",
+    "size": "L",
+    "depends_on": [
+      "B10"
+    ],
+    "skill": "run",
+    "output": "results/quality/* · results/deploy/E2E.md",
+    "done": false
+  },
+  {
+    "id": "B12",
+    "title": "วัดความจุ c1/c2/c3 + failover",
+    "size": "L",
+    "depends_on": [
+      "B11"
+    ],
+    "skill": "diagnose",
+    "output": "results/serving/*",
+    "done": false
+  },
+  {
+    "id": "B13",
+    "title": "Playwright e2e V1-V17 + BUG-HUNT (BUG_MODE=1)",
+    "size": "M",
+    "depends_on": [
+      "B07"
+    ],
+    "skill": "mattpocock-skills:code-review",
+    "output": "test/e2e · test/BUG-HUNT.md",
+    "done": false
+  },
+  {
+    "id": "B14",
+    "title": "ปิดงาน: DELIVERY · REPORT · tag hw-final · Release",
+    "size": "M",
+    "depends_on": [
+      "B08",
+      "B12",
+      "B13"
+    ],
+    "skill": "docs",
+    "output": "DELIVERY.md · plan/REPORT.md",
+    "done": false
+  }
+]

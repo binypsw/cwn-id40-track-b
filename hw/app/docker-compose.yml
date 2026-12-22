@@ -1,0 +1,70 @@
+# VoiceOfCustomer · โหมดจำลอง (แทร็ก B ข้อ 2) · tag hw-40b-0f4bd9
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: voc
+      POSTGRES_PASSWORD: voc
+      POSTGRES_DB: voc
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U voc -d voc"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    restart: unless-stopped
+
+  mock-ai-0:
+    build: ./mock-ai
+    environment:
+      MOCK_DELAY_MS: ${MOCK_DELAY_MS:-200}
+      MOCK_NAME: mock-ai-0
+    restart: unless-stopped
+
+  mock-ai-1:
+    build: ./mock-ai
+    environment:
+      MOCK_DELAY_MS: ${MOCK_DELAY_MS:-200}
+      MOCK_NAME: mock-ai-1
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:1.27-alpine
+    environment:
+      AI_API_KEY: ${AI_API_KEY:-mock-dev-key}
+    volumes:
+      - ./nginx/default.conf.template:/etc/nginx/templates/default.conf.template:ro
+      - ./logs:/var/log/hw
+    depends_on:
+      - mock-ai-0
+      - mock-ai-1
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ./web
+      args:
+        GIT_COMMIT: ${GIT_COMMIT:-unknown}
+    ports:
+      - "${WEB_PORT:-3430}:3430"
+    environment:
+      PORT: "3430"
+      DATABASE_URL: ${DATABASE_URL:-postgres://voc:voc@db:5432/voc}
+      AI_MODE: ${AI_MODE:-mock}
+      AI_BASE_URL: ${AI_BASE_URL:-http://nginx:8080}
+      AI_API_KEY: ${AI_API_KEY:-mock-dev-key}
+      AI_MODEL: ${AI_MODEL:-voc}
+      ENABLE_TEST_API: ${ENABLE_TEST_API:-1}
+      TEST_KEY: ${TEST_KEY:-hw-test-key}
+      BUG_MODE: ${BUG_MODE:-0}
+      STUDENT_TAG: ${STUDENT_TAG:-hw-40b-0f4bd9}
+      SESSION_SECRET: ${SESSION_SECRET:-dev-only-session-secret}
+      INSTANCE_ID: ${INSTANCE_ID:-}
+      PROMPT_PATH: /prompt/prompt.md
+    volumes:
+      - ../results/train/prompt.md:/prompt/prompt.md:ro
+    depends_on:
+      db:
+        condition: service_healthy
+      nginx:
+        condition: service_started
+    restart: unless-stopped

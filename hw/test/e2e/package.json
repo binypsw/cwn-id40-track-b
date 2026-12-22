@@ -1,0 +1,7 @@
+{
+  "name": "voc40b-e2e",
+  "private": true,
+  "version": "1.0.0",
+  "type": "commonjs",
+  "devDependencies": { "@playwright/test": "1.49.1" }
+}

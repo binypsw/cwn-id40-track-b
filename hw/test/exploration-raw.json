@@ -1,0 +1,739 @@
+[
+ {
+  "charter": "CH-1",
+  "what": "รหัสผิด",
+  "found": {
+   "url": "http://host.docker.internal:3450/login",
+   "error": "ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง",
+   "cookies": []
+  }
+ },
+ {
+  "charter": "CH-1",
+  "what": "staff1 login แล้วไปที่",
+  "found": "http://host.docker.internal:3450/submit"
+ },
+ {
+  "charter": "CH-1",
+  "what": "staff1 เปิด /submit",
+  "found": {
+   "url": "http://host.docker.internal:3450/submit",
+   "stamp": "hw-40b-0f4bd9 · mock · unknown · 2026-12-22T08:47:44.836Z",
+   "hasFileInput": 0
+  }
+ },
+ {
+  "charter": "CH-1",
+  "what": "staff1 เปิด /results",
+  "found": {
+   "url": "http://host.docker.internal:3450/results",
+   "stamp": "hw-40b-0f4bd9 · mock · unknown · 2026-12-22T08:47:44.904Z",
+   "hasFileInput": 0
+  }
+ },
+ {
+  "charter": "CH-1",
+  "what": "staff1 เปิด /report",
+  "found": {
+   "url": "http://host.docker.internal:3450/login",
+   "stamp": "hw-40b-0f4bd9 · mock · unknown · 2026-12-22T08:47:45.017Z",
+   "hasFileInput": 0
+  }
+ },
+ {
+  "charter": "CH-1",
+  "what": "staff1 เปิด /telemetry",
+  "found": {
+   "url": "http://host.docker.internal:3450/login",
+   "stamp": "hw-40b-0f4bd9 · mock · unknown · 2026-12-22T08:47:45.103Z",
+   "hasFileInput": 0
+  }
+ },
+ {
+  "charter": "CH-1",
+  "what": "admin1 หน้าแรกหลัง login=http://host.docker.internal:3450/telemetry และผลเปิดแต่ละหน้า",
+  "found": {
+   "/submit": {
+    "status": 200,
+    "final": "/login"
+   },
+   "/results": {
+    "status": 200,
+    "final": "/login"
+   },
+   "/report": {
+    "status": 200,
+    "final": "/login"
+   },
+   "/telemetry": {
+    "status": 200,
+    "final": "/telemetry"
+   }
+  }
+ },
+ {
+  "charter": "CH-1",
+  "what": "reviewer1 หน้าแรกหลัง login=http://host.docker.internal:3450/results และผลเปิดแต่ละหน้า",
+  "found": {
+   "/submit": {
+    "status": 200,
+    "final": "/login"
+   },
+   "/results": {
+    "status": 200,
+    "final": "/results"
+   },
+   "/report": {
+    "status": 200,
+    "final": "/report"
+   },
+   "/telemetry": {
+    "status": 200,
+    "final": "/login"
+   }
+  }
+ },
+ {
+  "charter": "CH-1",
+  "what": "API ไม่ล็อกอิน",
+  "found": {
+   "/api/results": 401,
+   "/api/report": 401,
+   "/api/telemetry": 401,
+   "/api/report/csv": 401,
+   "/api/me": 401
+  }
+ },
+ {
+  "charter": "CH-1",
+  "what": "test API ไม่มี key / key ผิด",
+  "found": {
+   "noKey": 403,
+   "wrongKey": 403
+  }
+ },
+ {
+  "charter": "CH-1",
+  "what": "staff ยิง override ตรง / admin ยิง batches",
+  "found": {
+   "staffOverride": 403,
+   "adminBatch": 403
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "ว่าง",
+  "found": {
+   "status": 400,
+   "body": "ไม่มีข้อความ ชุดต้องมี 1-30 รายการ (G1)",
+   "added": 0
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "1 บรรทัด",
+  "found": {
+   "status": 201,
+   "body": {
+    "batch_id": "04f35408-9c47-4c4e-9e9c-095513fc9d8e",
+    "size": 1,
+    "urgent": false,
+    "item_ids": [
+     "7d4120a7-8fd4-4ba1-8a5c-735150789527"
+    ]
+   },
+   "added": 1
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "30 บรรทัด",
+  "found": {
+   "status": 201,
+   "body": {
+    "batch_id": "43230cfe-d611-46f1-a685-92ec58db7b32",
+    "size": 30,
+    "urgent": false,
+    "item_ids": [
+     "825433de-fc29-49dc-9118-3c40c5139cbe",
+     "329ca8aa-3e6a-4625-8cd6-6e5ed9fd0a66",
+     "c6ddb3c4-692f-4457-9342-7a7600e4aedb",
+     "7fc2e1b2-4fa1-4233-994c-c0bd777cb8f7",
+     "c510e5bb-7751-40d7-8135-7c7352d1c695",
+     "fac583af-f8af-4e0b-b17e-94611817592e",
+     "6ee2a30d-3ad3-4f11-81e9-5a5253f9d474",
+     "bcf1ae24-25bf-46d1-b007-b9f653416dde",
+     "b4f193bc-89f7-4ee1-9953-0dc5cb41dbc2",
+     "ae47050f-dec7-4864-b5d3-d83cb63036ba",
+     "b41db388-8c0e-4779-9515-c99841cb327b",
+     "e90893f2-44be-4c47-93f2-ca4d18ce3565",
+     "03a938db-86c5-446b-8787-57185073d1b0",
+     "744f5447-cf86-4fbf-9ad0-4dc6d15c6a47",
+     "3b1b0e86-21dd-4888-b3b9-f0c4dd3babea",
+     "0a264b3c-2e76-42fc-9a95-a9702b16109d",
+     "b114ae31-c455-4291-8b28-efe5b34e23aa",
+     "b47c8a3c-00af-4056-8aa3-f1de3666f3ba",
+     "0c5cda9a-4e69-4c2e-a946-26c28d283534",
+     "9d63240f-e533-4d05-ac93-554c308fcd54",
+     "95805ff9-aba4-49cd-b2af-bf63bfb36b78",
+     "cf26ef16-9b30-4b7d-8360-d20e66b564a3",
+     "48c5eefe-0120-4097-b121-4cd39274f8a0",
+     "8dbabfc3-b7d5-4720-a0bf-66a3a9df51ff",
+     "22e73ffa-63d6-4f3c-a9e7-d1162c18bc34",
+     "44b25cce-af8d-454c-9aff-7bdfcbc60a31",
+     "dbb85d66-56fc-4348-a457-bd4d65058eca",
+     "f700c521-e464-4234-8569-a1aba3a469bb",
+     "c5936bf0-22c6-4133-9d32-316c50b02948",
+     "02a309bb-443d-44e4-862e-2c779582e5d5"
+    ]
+   },
+   "added": 30
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "31 บรรทัด",
+  "found": {
+   "status": 400,
+   "body": "ชุดมี 31 รายการ เกิน 30 (G1)",
+   "added": 0
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "500 ตัวอักษร",
+  "found": {
+   "status": 201,
+   "body": {
+    "batch_id": "238a65e3-8d38-4dec-a784-f8b2fe4878e2",
+    "size": 1,
+    "urgent": false,
+    "item_ids": [
+     "f6f70bf0-10d7-4a2b-98c8-a0b710474ecf"
+    ]
+   },
+   "added": 1
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "501 ตัวอักษร",
+  "found": {
+   "status": 400,
+   "body": "บรรทัดที่ 1 ยาว 501 ตัวอักษร เกิน 500 (G2)",
+   "added": 0
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "[[neg:90]] + 500",
+  "found": {
+   "status": 201,
+   "body": {
+    "batch_id": "db85bee0-583a-471e-88b0-0929c9356105",
+    "size": 1,
+    "urgent": false,
+    "item_ids": [
+     "9bc82fac-8212-4339-8384-66114312b62f"
+    ]
+   },
+   "added": 1
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "[[neg:90]] + 501",
+  "found": {
+   "status": 400,
+   "body": "บรรทัดที่ 1 ยาว 501 ตัวอักษร เกิน 500 (G2)",
+   "added": 0
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "ช่องว่าง 10 รอบ 500",
+  "found": {
+   "status": 201,
+   "body": {
+    "batch_id": "2454afe4-c0b4-4a94-942d-2463e62f2872",
+    "size": 1,
+    "urgent": false,
+    "item_ids": [
+     "aa615aa0-f082-49c3-bf1a-9f975ebc352a"
+    ]
+   },
+   "added": 1
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "5 ดี + ว่างกลาง",
+  "found": {
+   "status": 400,
+   "body": "บรรทัดที่ 3 ว่าง (G2)",
+   "added": 0
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "ช่องว่างล้วน",
+  "found": {
+   "status": 400,
+   "body": "ไม่มีข้อความ ชุดต้องมี 1-30 รายการ (G1)",
+   "added": 0
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "5 บรรทัด + \\n ท้าย 1 ตัว",
+  "found": {
+   "status": 201,
+   "body": {
+    "batch_id": "08d25b90-86cb-4773-bff8-069886db090a",
+    "size": 5,
+    "urgent": false,
+    "item_ids": [
+     "98ec660d-cefb-43cc-b65c-6dc7e912b0ed",
+     "d4609445-2371-4d7c-86c1-e408597441e1",
+     "286e90d7-49a7-4749-8c48-fc1cfdfe26fa",
+     "38ab4a50-6a95-41ea-9754-7a88c361d045",
+     "ead18163-304c-4107-9fd3-510ee1ef9200"
+    ]
+   },
+   "added": 5
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "5 บรรทัด + \\n\\n ท้าย 2 ตัว",
+  "found": {
+   "status": 400,
+   "body": "บรรทัดที่ 6 ว่าง (G2)",
+   "added": 0
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "CRLF 3 บรรทัด",
+  "found": {
+   "status": 201,
+   "body": {
+    "batch_id": "30702c1f-14fc-450c-b981-8b4a0d07bac1",
+    "size": 3,
+    "urgent": false,
+    "item_ids": [
+     "8803f82c-834f-4e40-8b1b-d480997b7665",
+     "e68f5405-e771-41b2-a2cb-8390dd65cf29",
+     "c36db618-de48-4174-9b39-2f44f6539955"
+    ]
+   },
+   "added": 3
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "ด่วน 4",
+  "found": {
+   "status": 201,
+   "body": {
+    "batch_id": "738e586c-f810-4d42-85e0-599f3aff7ba3",
+    "size": 4,
+    "urgent": true,
+    "item_ids": [
+     "692f96bf-3aba-4bd4-855f-5991760fab5a",
+     "1a66c9a4-49f8-44a8-8b3c-cd5e01412a2b",
+     "9a1cd7a5-be1e-4abe-b609-a0350f8c9dc9",
+     "89ad5787-93d6-4065-b160-02373b60176f"
+    ]
+   },
+   "added": 4
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "ด่วน 5",
+  "found": {
+   "status": 201,
+   "body": {
+    "batch_id": "74b527bf-873e-4e2e-8f8b-c284a1698717",
+    "size": 5,
+    "urgent": true,
+    "item_ids": [
+     "2cc84499-a123-47f0-8cb5-b0496b3e5af7",
+     "79289c35-c9b2-4f98-8010-ff2ecdd72181",
+     "6ca3c064-632e-44a6-8c22-903be3585d95",
+     "18f8c455-acc6-4693-864c-48eb8feb601a",
+     "0a4c0830-6ece-43c6-bcf9-74c31bf718dd"
+    ]
+   },
+   "added": 5
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "ด่วน 6",
+  "found": {
+   "status": 400,
+   "body": "ชุดด่วนมี 6 รายการ เกิน 5 (G3)",
+   "added": 0
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "ปกติ 6",
+  "found": {
+   "status": 201,
+   "body": {
+    "batch_id": "53961519-648a-4138-b0f7-e74fcf300e6a",
+    "size": 6,
+    "urgent": false,
+    "item_ids": [
+     "c5987246-a48d-4123-b3cf-27698a8cf941",
+     "5fae21e9-cd65-4788-a5cc-52ffe6e8a220",
+     "944aea18-ad7a-41b6-bf7c-5f887b4dea3d",
+     "febc3fb1-dd4a-48b9-9124-4bac30a8703d",
+     "d0494a92-8dad-41b4-a26a-dda077a0ab07",
+     "8afd1d55-bb38-4a6f-9154-1b98733ec574"
+    ]
+   },
+   "added": 6
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "multipart",
+  "found": {
+   "status": 415
+  }
+ },
+ {
+  "charter": "CH-2",
+  "what": "รายการ 500 ตัวอักษรได้สถานะ",
+  "found": [
+   {
+    "head": "กกกกกกกกกกก",
+    "len": 500,
+    "status": "OK"
+   },
+   {
+    "head": "[[neg:90]] ",
+    "len": 500,
+    "status": "ALERT"
+   },
+   {
+    "head": "กกกกกกกกกกก",
+    "len": 500,
+    "status": "OK"
+   }
+  ]
+ },
+ {
+  "charter": "CH-2",
+  "what": "ฟิลด์ที่ API /api/results ส่งกลับ",
+  "found": [
+   "id",
+   "batch_id",
+   "item_no",
+   "text",
+   "length",
+   "unit",
+   "urgent",
+   "state",
+   "label",
+   "conf_pct",
+   "status",
+   "original_status",
+   "seq",
+   "attempts",
+   "upstream",
+   "request_id",
+   "created_at"
+  ]
+ },
+ {
+  "charter": "CH-2",
+  "what": "ข้อความสั้นผ่าน UI",
+  "found": [
+   [
+    "[[neg:70]] แย",
+    "INVALID"
+   ],
+   [
+    "[[q:90]] ?!",
+    "INVALID"
+   ],
+   [
+    "ดีๆ",
+    "OK"
+   ],
+   [
+    "55",
+    "INVALID"
+   ],
+   [
+    "ดี",
+    "INVALID"
+   ]
+  ]
+ },
+ {
+  "charter": "CH-2",
+  "what": "UI 501 ตัวอักษร submit-error",
+  "found": "บรรทัดที่ 1 ยาว 501 ตัวอักษร เกิน 500 (G2)"
+ },
+ {
+  "charter": "CH-3",
+  "what": "แถวขณะ Dispatcher หยุด",
+  "found": [
+   {
+    "status": "QUEUED",
+    "state": "QUEUED",
+    "seq": null,
+    "attempts": 0
+   },
+   {
+    "status": "QUEUED",
+    "state": "QUEUED",
+    "seq": null,
+    "attempts": 0
+   },
+   {
+    "status": "QUEUED",
+    "state": "QUEUED",
+    "seq": null,
+    "attempts": 0
+   }
+  ]
+ },
+ {
+  "charter": "CH-3",
+  "what": "ลำดับหยิบ (U=ด่วน N=ปกติ) ปกติ10+ด่วน5+5",
+  "found": "UUUUNUUUUNUUNNNNNNNN"
+ },
+ {
+  "charter": "CH-3",
+  "what": "fail2/poison",
+  "found": [
+   {
+    "t": "กติสอง",
+    "status": "OK",
+    "attempts": 1,
+    "label": "neu",
+    "conf": 90,
+    "seq": 4
+   },
+   {
+    "t": "ิหนึ่ง",
+    "status": "OK",
+    "attempts": 1,
+    "label": "neu",
+    "conf": 90,
+    "seq": 3
+   },
+   {
+    "t": "poison",
+    "status": "ERROR",
+    "attempts": 3,
+    "label": null,
+    "conf": null,
+    "seq": 2
+   },
+   {
+    "t": " fail2",
+    "status": "ALERT",
+    "attempts": 3,
+    "label": "neg",
+    "conf": 90,
+    "seq": 1
+   }
+  ]
+ },
+ {
+  "charter": "CH-3",
+  "what": "attempts หลังรอเพิ่ม 4 วินาที",
+  "found": [
+   1,
+   1,
+   3,
+   3
+  ]
+ },
+ {
+  "charter": "CH-3",
+  "what": "P=170 ส่ง 30 แล้วส่ง 30 อีก",
+  "found": [
+   {
+    "n": 30,
+    "status": 201,
+    "ra": null
+   },
+   {
+    "n": 30,
+    "status": 429,
+    "ra": "240"
+   }
+  ]
+ },
+ {
+  "charter": "CH-3",
+  "what": "P=200 ส่ง 1",
+  "found": {
+   "status": 429,
+   "ra": "60"
+  }
+ },
+ {
+  "charter": "CH-3",
+  "what": "P=200 ด่วน 5",
+  "found": 201
+ },
+ {
+  "charter": "CH-3",
+  "what": "telemetry pending",
+  "found": {
+   "pending": 200,
+   "by_state": {
+    "QUEUED": 205
+   },
+   "paused": true,
+   "upstreams": [
+    {
+     "addr": "172.18.0.2:9000",
+     "count": 0,
+     "state": "up"
+    },
+    {
+     "addr": "172.18.0.4:9000",
+     "count": 0,
+     "state": "up"
+    }
+   ]
+  }
+ },
+ {
+  "charter": "CH-4",
+  "what": "reviewer เห็นปุ่ม override-open กี่ปุ่ม",
+  "found": 2
+ },
+ {
+  "charter": "CH-4",
+  "what": "เหตุผล 9 ตัว",
+  "found": {
+   "error": "เหตุผลต้องยาวอย่างน้อย 10 ตัวอักษร (G8)",
+   "status": "ALERT"
+  }
+ },
+ {
+  "charter": "CH-4",
+  "what": "ประชดค่ะ (8 code point)",
+  "found": "เหตุผลต้องยาวอย่างน้อย 10 ตัวอักษร (G8)"
+ },
+ {
+  "charter": "CH-4",
+  "what": "เหตุผล 10 ตัว",
+  "found": [
+   [
+    "[[neg:90]] แย่มาก",
+    "OK",
+    "ALERT"
+   ],
+   [
+    "[[pos:90]] ดีมาก",
+    "OK",
+    "OK"
+   ]
+  ]
+ },
+ {
+  "charter": "CH-4",
+  "what": "report-date ค่าเริ่มต้น",
+  "found": "2026-12-22"
+ },
+ {
+  "charter": "CH-4",
+  "what": "report-row",
+  "found": [
+   {
+    "testid": "report-row",
+    "unit": "U1",
+    "okRate": "100.0",
+    "alert": "none",
+    "total": "2",
+    "nOk": "2",
+    "nWarn": "0",
+    "nAlert": "0",
+    "nInvalid": "0",
+    "nError": "0"
+   },
+   {
+    "testid": "report-row",
+    "unit": "U2",
+    "okRate": "NA",
+    "alert": "none",
+    "total": "0",
+    "nOk": "0",
+    "nWarn": "0",
+    "nAlert": "0",
+    "nInvalid": "0",
+    "nError": "0"
+   }
+  ]
+ },
+ {
+  "charter": "CH-4",
+  "what": "CSV",
+  "found": {
+   "file": "report_2026-12-22.csv",
+   "content": "date,unit,total,ok,warn,alert,invalid,error,ok_rate\n2026-12-22,U1,2,2,0,0,0,0,100.0\n2026-12-22,U2,0,0,0,0,0,0,NA\n"
+  }
+ },
+ {
+  "charter": "CH-4",
+  "what": "telemetry มีข้อความลูกค้า?",
+  "found": {
+   "hasDeeMak": false,
+   "hasYae": false,
+   "pending": "0",
+   "upstreams": [
+    {
+     "testid": "upstream-row",
+     "upstream": "172.18.0.2:9000",
+     "state": "up",
+     "count": "1"
+    },
+    {
+     "testid": "upstream-row",
+     "upstream": "172.18.0.4:9000",
+     "state": "up",
+     "count": "1"
+    }
+   ]
+  }
+ },
+ {
+  "charter": "CH-4",
+  "what": "API /api/telemetry keys",
+  "found": [
+   "pending",
+   "by_state",
+   "paused",
+   "upstreams"
+  ]
+ },
+ {
+  "charter": "CH-4",
+  "what": "upstream หลัง 30 รายการ",
+  "found": [
+   {
+    "addr": "172.18.0.2:9000",
+    "count": 16,
+    "state": "up"
+   },
+   {
+    "addr": "172.18.0.4:9000",
+    "count": 14,
+    "state": "up"
+   }
+  ]
+ }
+]

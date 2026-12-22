@@ -1,0 +1,15 @@
+# ซ้อมบนเครื่องที่ไม่มี GPU: NGINX (config ที่ render จาก nginx.conf) ใน Docker + stub_vllm 2 ตัวบน host
+#   REH_DIR=<โฟลเดอร์ที่มี nginx.conf hw_key.conf และ logs/> REH_PORT=18080 docker compose -p voc40b-gpu -f rehearsal.compose.yml up -d
+# พอร์ต host ${REH_PORT:-18080} -> 8080 ใน container · upstream = IPv4 ของ host:<พอร์ตของ stub> (เช่น 192.168.65.254:18001 · ไม่ใช้ชื่อ host.docker.internal เพราะได้ IPv6 ด้วย)
+name: voc40b-gpu
+services:
+  nginx:
+    image: nginx:1.27-alpine
+    ports:
+      - "${REH_PORT:-18080}:8080"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ${REH_DIR:?ตั้ง REH_DIR}/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ${REH_DIR}/hw_key.conf:/etc/nginx/hw_key.conf:ro
+      - ${REH_DIR}/logs:/var/log/hw

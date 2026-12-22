@@ -1,0 +1,6 @@
+FROM node:22-alpine
+WORKDIR /app
+COPY server.js .
+ENV PORT=9000
+EXPOSE 9000
+CMD ["node", "server.js"]

@@ -1,0 +1,19 @@
+# secrets และไฟล์ใหญ่ (ห้าม commit)
+.env
+*.env.local
+_private/
+node_modules/
+.next/
+hidden_eval/
+hw/results/**/weights/
+*.safetensors
+*.gguf
+*.bin
+adapter/
+adapter.tar.gz
+__pycache__/
+*.pyc
+.venv/
+# ล็อกขณะรัน (ล็อกหลักฐานจริงบน GPU commit แยกตามขั้นตอนใน README_central)
+hw/app/logs/*
+!hw/app/logs/.gitkeep

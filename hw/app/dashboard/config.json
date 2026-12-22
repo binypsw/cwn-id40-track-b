@@ -1,0 +1,11 @@
+{
+  "track": "B",
+  "title": "VoiceOfCustomer · sentiment classification",
+  "tag": "hw-40b-0f4bd9",
+  "nonce": "0f4bd9qr42ne",
+  "examinee": "40b",
+  "metric_label": "macro_f1",
+  "eval_total": 200,
+  "port": 19041,
+  "web_default_url": "http://127.0.0.1:3430"
+}

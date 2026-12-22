@@ -1,0 +1,4 @@
+# สคริปต์ที่ scp ขึ้นเครื่อง Linux ต้องเป็น LF (บน Windows + core.autocrlf จะกลายเป็น CRLF แล้ว bash พัง)
+*.sh text eol=lf
+*.py text eol=lf
+nginx.conf text eol=lf
