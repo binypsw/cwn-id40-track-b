@@ -1,0 +1,26 @@
+[2026-12-23T05:52:58Z] phase=eval
+wrote /root/hw/results/serving/nginx.conf nginx_c1.conf nginx_c2.conf (upstream 127.0.0.1:8001 127.0.0.1:8002 · listen 8080 · logs /root/hw/results/serving)
+wrote key include /etc/nginx/hw_key.conf (ไม่ commit ไฟล์นี้)
+nginx: the configuration file /root/hw/results/serving/nginx.conf syntax is ok
+nginx: configuration file /root/hw/results/serving/nginx.conf test is successful
+gpu0 port 8001 max-num-seqs 256 pid 17712 (log /root/hw/results/serving/vllm_logs/vllm_gpu0_8001.log)
+gpu1 port 8002 max-num-seqs 256 pid 17714 (log /root/hw/results/serving/vllm_logs/vllm_gpu1_8002.log)
+port 8001 พร้อม
+port 8002 พร้อม
+ตรวจ GPU: nvidia-smi --query-gpu=index,memory.used --format=csv
+nginx: [error] invalid PID number "" in "/run/nginx.pid"
+nginx (nginx.conf) พร้อม
+wrote 800 lines to /root/hw/results/train/val_predictions_baseline.jsonl (answer=null: 0)
+{"macro_f1": 0.454, "recall_neg": 0.726, "accuracy_pct": 51.7, "f1_per_class": {"pos": 0.425, "neu": 0.509, "neg": 0.71, "q": 0.173}, "n": 800}
+wrote 800 lines to /root/hw/results/train/val_predictions_trained.jsonl (answer=null: 0)
+{"macro_f1": 0.603, "recall_neg": 0.752, "accuracy_pct": 69.9, "f1_per_class": {"pos": 0.563, "neu": 0.739, "neg": 0.757, "q": 0.353}, "n": 800}
+wrote 200 lines to /root/hw/results/quality/baseline_predictions.jsonl (answer=null: 0)
+wrote 200 lines to /root/hw/results/quality/predictions.jsonl (answer=null: 0)
+nginx_access.log: 2001 บรรทัด (request_id ซ้ำ 0)
+K7 baseline_predictions.jsonl: แถว 200 · request_id 200 · ไม่พบใน log 0 · x_upstream ไม่ตรง 0 · เวลาต่าง > 2.0s 0 · request_id ซ้ำในไฟล์ 0
+K9 baseline_predictions.jsonl: answer=null 0/200 · คำนวณซ้ำไม่ตรง 0 · conf ต่างกัน 20 ค่า · logprob ต่างกัน 61 ค่า
+K8 baseline_predictions.jsonl: สัดส่วนต่อ upstream 8001=51.0% 8002=49.0%
+K7 predictions.jsonl: แถว 200 · request_id 200 · ไม่พบใน log 0 · x_upstream ไม่ตรง 0 · เวลาต่าง > 2.0s 0 · request_id ซ้ำในไฟล์ 0
+K9 predictions.jsonl: answer=null 0/200 · คำนวณซ้ำไม่ตรง 0 · conf ต่างกัน 61 ค่า · logprob ต่างกัน 211 ค่า
+K8 predictions.jsonl: สัดส่วนต่อ upstream 8001=50.5% 8002=49.5%
+RESULT: PASS

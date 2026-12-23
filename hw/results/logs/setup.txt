@@ -1,0 +1,9 @@
+== 1) GPU
+GPU 0: NVIDIA GeForce RTX 3090 (UUID: GPU-23bad171-5887-5f87-0667-d75ca4a167cc)
+GPU 1: NVIDIA GeForce RTX 3090 (UUID: GPU-e2ccd895-3395-1557-f153-b345d9eb4821)
+0, GPU-23bad171-5887-5f87-0667-d75ca4a167cc, NVIDIA GeForce RTX 3090, 24576 MiB
+1, GPU-e2ccd895-3395-1557-f153-b345d9eb4821, NVIDIA GeForce RTX 3090, 24576 MiB
+== 2) apt
+debconf: delaying package configuration, since apt-utils is not installed
+== 3) pip (ใช้ uv ถ้ามี เพื่อความเร็ว)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.

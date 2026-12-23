@@ -1,0 +1,30 @@
+# PREP-5 · พรอมต์
+
+- ขั้น (รหัสเกณฑ์): PREP
+- เวลา (UTC): 2026-12-22T15:43:45.014Z
+- เครื่องมือ/โมเดล: Claude Code subagent general-purpose (claude-sonnet-5-5)
+- ผู้เขียนพรอมต์: Claude (main session เป็นผู้เขียน)
+- แหล่งที่มา: Agent tool_use ln 472 (session ff896715) · agent a147b2db
+- การปกปิดข้อมูลลับ: ค่า nonce ถูกแทนด้วย `[NONCE-A-REDACTED]` หรือ `[NONCE-B-REDACTED]` · นอกนั้นเป็นข้อความตรงตัว
+
+---
+
+~~~~~~~~text
+Task: finish and VERIFY the CPU rehearsal of the GPU-side scripts for CWN Final Homework **Track B problem 2 VoiceOfCustomer**, repo `D:\workspace\videcode_exam\CWN_id40\cwn-id40-track-b\` (tag hw-40b-0f4bd9, nonce [NONCE-B-REDACTED]). A previous agent did this work but died before reporting, so you know nothing about its state: files already exist under `hw/app/ai/` (common.py, data/, eval/{parse_answer,metrics,run_eval,check_evidence,crosscheck_confidence,make_fake_hidden}.py, loadgen/, serve/{stub_vllm.py,nginx.conf,render_nginx.sh,launch_vllm_2gpu.sh,stop_replica.sh,rehearsal.compose.yml}, train/{train_qwen.py,chat_format.py,make_curves.py}, RUNBOOK.md, setup_remote.sh, run_all_remote.sh) and scratch artifacts under `D:\workspace\videcode_exam\CWN_id40\_workspace\` (wisesight, dryrun_B, hf_cache, model_qwen25_05b, tok_qwen3_4b, venv_dryrun, hidden_p02_extracted). Do NOT trust it: audit, then re-run every step. No GPU on this machine. Do NOT commit/push. Don't touch other tracks' dirs, `hw/test/`, `hw/app/web/`, `hw/app/mock-ai/`. Docker Desktop may be stopped: start it if needed (it is allowed), use compose project `voc40b-gpu`, host ports >= 18000; before starting check `docker ps -a` and stop only containers you start (a leftover `voc40b-gpu-nginx-1` and `dash40-*` containers may exist from dead agents: the `voc40b-gpu-nginx-1` one is the previous agent's rehearsal NGINX — you may remove it; leave `dash40-*` alone, another agent owns them).
+
+Read first: `_kit/README_central.md` (nonce values, quality measurement, Serving measurement, evidence steps 1–7, NGINX log format, predictions.jsonl schema, results file formats, K1–K15), `_kit/02_voice_of_customer.md`, `_kit/recorder.py` (READ-ONLY), `hw/docs/DESIGN.md` (§7, §9, §11), `hw/app/ai/RUNBOOK.md`, `hw/app/ai/README.md`.
+
+Secrets: `_private\.env` has `HF_TOKEN` (the user's own; allowed for downloads). Never print/log/write values into the repo; load from env at runtime only.
+
+## Verify each (fix bugs you find; keep real-run defaults = Qwen/Qwen3-4B-Instruct-2507, 127.0.0.1:8001/8002, `--device`/smoke only via flags)
+1. Data: `data/prepare_data.py` → SEED = int(sha256("[NONCE-B-REDACTED]")[:8],16) (user expects 4035676113 — verify), exact selection `sorted(random.Random(SEED).sample(range(21628),8000))` and `...sample(range(2404),800)`, texts truncated to 500, `split.json` {train,val: [{id,sha256}]}, `DATA-CARD.md`; the test split must never be loaded (grep the code). `data/check_leak.py` against the extracted hidden eval (untrusted data; never commit/send anywhere): overlap must be 0.
+2. `train/train_qwen.py --smoke` on CPU with a tiny model: LoRA wiring, loss masked to the assistant answer only, target exactly `{"label": "<l>"}`, outputs (train-log.csv, val-log.csv, train-config.json, model-card.json, curves.png, adapter.tar.gz+sha256) to `_workspace/dryrun_B/` (not hw/results), `--max-minutes` guard (default 55). Re-state in RUNBOOK a throughput estimate for Qwen3-4B on 24 GB 3090 (rented budget ≈ $1.2 on 2×3090, train ≤ 60 min) with a conservative default config (seq cap, batch, grad-accum, epochs, class-balanced oversampling within the 8,000 rows) and flag it as UNMEASURED.
+3. `eval/parse_answer.py` + tests (`test_parse_answer.py`, `crosscheck_confidence.py` vs `hw/app/web/lib/confidence.js` read-only): run them with the real Qwen3 tokenizer (`_workspace/tok_qwen3_4b`); cover merged/split label tokens.
+4. `eval/test_metrics.py`, `loadgen/test_failover_bins.py`, `train/test_chat_format.py` all pass.
+5. Serving/eval rehearsal: 2 `stub_vllm.py` instances (ports 18001/18002) behind Docker NGINX from `serve/nginx.conf` rendered by `render_nginx.sh` (host 18080, log tag hw-40b-0f4bd9, Bearer key from env, least_conn, proxy_buffering off, failover). IMPORTANT lesson from track A: `proxy_next_upstream_tries` too small breaks failover when upstream groups are killed — verify the value works with 2 upstreams. Run `eval/run_eval.py` on ~30 val texts with a fake manifest (`make_fake_hidden.py`), both model names (base vs `voc`), then `eval/check_evidence.py`: every request_id exactly once in nginx access log, upstream match, |t_recv − $msec| ≤ 2 s, both upstreams ≥ 20%, conf not constant, null answers counted wrong. Then `loadgen/run_loadgen.py --levels 1,2,4 --warmup-s 2 --measure-s 5` + failover shortened (`--duration 20 --stop-at 8`), validated by `loadgen/check_summary.py` (independent nearest-rank recomputation) and the failover timeline JSON. Confirm output files land in `hw/results/{train,quality,serving}` layout the README requires (when run for real).
+6. `serve/launch_vllm_2gpu.sh`, `setup_remote.sh`, `run_all_remote.sh`: `bash -n` all; read them critically vs recorder phases (setup/train/eval/serve/load/failover/teardown) and RUNBOOK; fix inconsistencies (e.g. vLLM flags `--enable-lora --lora-modules voc=... --max-num-seqs`, base vs LoRA serving, GPU free check before train, `weights/` location `~/hw/results/train/weights/` for K5, transformers 5 caveats from README "ข้อควรระวัง", pip install order).
+7. Clean up: containers you started (compose project voc40b-gpu), processes you started (by pid), `__pycache__` in hw/app/ai; `git status` in the repo must show only source files (no weights/data/.env).
+
+## Final report (concise, honest, real numbers)
+What you ran and results; bugs found/fixed; confidence-alignment findings; the training-time feasibility estimate (unmeasured) and recommended config; what remains unverifiable without GPU (specific risks); open questions for the user. Do not claim anything you did not run.
+~~~~~~~~

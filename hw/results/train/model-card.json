@@ -1,0 +1,14 @@
+{
+  "tag": "hw-40b-0f4bd9",
+  "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "train_seconds": 1779,
+  "best_epoch": 1,
+  "val_macro_f1": 0.6,
+  "files": [
+    {
+      "name": "adapter.tar.gz",
+      "sha256": "d771a7789ac93edddb30997fdadd70c964f06091d29c02390a914ed271f6e181",
+      "bytes": 122458393
+    }
+  ]
+}

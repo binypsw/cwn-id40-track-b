@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ✓  1 06-failover.spec.js:31:1 › TC-FO-2 · หยุด mock-ai-1 รอ 10 วินาที ส่ง 20 → ไม่มี ERROR ครบ 20 · upstream ที่หยุด down (V16) (2.7s)
+
+  1 passed (4.0s)

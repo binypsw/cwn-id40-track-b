@@ -1,0 +1,139 @@
+
+Running 7 tests using 1 worker
+
+  ✘  1 02-rules.spec.js:19:3 › TC-R1-2 · "[[neg:80]] ส่งช้า" → ALERT (3.0s)
+  ✘  2 02-rules.spec.js:19:3 › TC-R3-2 · "[[pos:50]] ใช้ได้" → OK (2.9s)
+  ✘  3 02-rules.spec.js:19:3 › TC-R3-5 · "[[neu:50]] ใช้ได้" → OK (2.9s)
+  ✓  4 04-queue.spec.js:70:1 › TC-G5-1 · fail2: ล้มเหลว 2 ครั้งแล้วสำเร็จครั้งที่ 3 → ผลปกติ attempts=3 (G5 V10 FR-12) (3.0s)
+  ✘  5 04-queue.spec.js:77:1 › TC-G5-2 · poison: ล้มเหลวครบ 3 → ERROR attempts=3 ไม่มีคำตอบ (G5 FR-11 V10) (2.8s)
+  ✘  6 04-queue.spec.js:89:1 › TC-G5-3 · ชุดผสม fail2 + poison + ปกติ 5: รายการอื่นได้ผลครบ attempts=1 (G5 V10 D-G5-3) (2.7s)
+  ✘  7 04-queue.spec.js:101:1 › TC-G5-4 · ส่งรายการ ERROR ใหม่ได้เป็นรายการใหม่ (G5 FR-23) (5.1s)
+
+
+  1) 02-rules.spec.js:19:3 › TC-R1-2 · "[[neg:80]] ส่งช้า" → ALERT ─────────────────────────────────
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"ALERT"[39m
+    Received: [31m"WARN"[39m
+
+      20 |     await L.loginOk(page, 'staff1');
+      21 |     const r = await L.statusOf(page, text);
+    > 22 |     expect(r.status).toBe(exp);
+         |                      ^
+      23 |     expect(r.original).toBe(exp);
+      24 |     expect(r.attempts).toBe(1);
+      25 |     expect(r.requestId).toBeTruthy();
+        at /e2e/src/tests/02-rules.spec.js:22:22
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../out/test-results-results-rerun/02-rules-TC-R1-2-·-neg-80-ส่งช้า-→-ALERT/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) 02-rules.spec.js:19:3 › TC-R3-2 · "[[pos:50]] ใช้ได้" → OK ────────────────────────────────────
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"OK"[39m
+    Received: [31m"WARN"[39m
+
+      20 |     await L.loginOk(page, 'staff1');
+      21 |     const r = await L.statusOf(page, text);
+    > 22 |     expect(r.status).toBe(exp);
+         |                      ^
+      23 |     expect(r.original).toBe(exp);
+      24 |     expect(r.attempts).toBe(1);
+      25 |     expect(r.requestId).toBeTruthy();
+        at /e2e/src/tests/02-rules.spec.js:22:22
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../out/test-results-results-rerun/02-rules-TC-R3-2-·-pos-50-ใช้ได้-→-OK/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) 02-rules.spec.js:19:3 › TC-R3-5 · "[[neu:50]] ใช้ได้" → OK ────────────────────────────────────
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"OK"[39m
+    Received: [31m"WARN"[39m
+
+      20 |     await L.loginOk(page, 'staff1');
+      21 |     const r = await L.statusOf(page, text);
+    > 22 |     expect(r.status).toBe(exp);
+         |                      ^
+      23 |     expect(r.original).toBe(exp);
+      24 |     expect(r.attempts).toBe(1);
+      25 |     expect(r.requestId).toBeTruthy();
+        at /e2e/src/tests/02-rules.spec.js:22:22
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../out/test-results-results-rerun/02-rules-TC-R3-5-·-neu-50-ใช้ได้-→-OK/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) 04-queue.spec.js:77:1 › TC-G5-2 · poison: ล้มเหลวครบ 3 → ERROR attempts=3 ไม่มีคำตอบ (G5 FR-11 V10) 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m3[39m
+    Received: [31m4[39m
+
+      79 |   await L.loginOk(page, 'staff1');
+      80 |   const r = await L.statusOf(page, '[[neg:90]] ส่งช้า poison');
+    > 81 |   expect(r.status).toBe('ERROR'); expect(r.attempts).toBe(3);
+         |                                                      ^
+      82 |   expect(r.label).toBe(''); expect(r.conf).toBe('');
+      83 |   await page.waitForTimeout(4000);   // ต้องไม่มีครั้งที่ 4
+      84 |   const it = (await s1.results())[0];
+        at /e2e/src/tests/04-queue.spec.js:81:54
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../out/test-results-results-rerun/04-queue-TC-G5-2-·-poison--8ec1d--3-ไม่มีคำตอบ-G5-FR-11-V10-/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) 04-queue.spec.js:89:1 › TC-G5-3 · ชุดผสม fail2 + poison + ปกติ 5: รายการอื่นได้ผลครบ attempts=1 (G5 V10 D-G5-3) 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBeLessThanOrEqual[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected: <= [32m3[39m
+    Received:    [31m4[39m
+
+       96 |   expect(rows.find((r) => r.text.includes('fail2')).attempts).toBe(3);
+       97 |   expect(rows.find((r) => r.text.includes('fail2')).status).toBe('ALERT');   // QA-21 ผลสุดท้ายของ fail2
+    >  98 |   expect(Math.max(...rows.map((r) => r.attempts))).toBeLessThanOrEqual(3);
+          |                                                    ^
+       99 | });
+      100 |
+      101 | test('TC-G5-4 · ส่งรายการ ERROR ใหม่ได้เป็นรายการใหม่ (G5 FR-23)', async ({ page }) => {
+        at /e2e/src/tests/04-queue.spec.js:98:52
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../out/test-results-results-rerun/04-queue-TC-G5-3-·-ชุดผสม--48486-บ-attempts-1-G5-V10-D-G5-3-/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) 04-queue.spec.js:101:1 › TC-G5-4 · ส่งรายการ ERROR ใหม่ได้เป็นรายการใหม่ (G5 FR-23) ───────────
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+    Received: [31mfalse[39m
+
+      118 |   expect(new Set(all.map((r) => r.text)).size).toBe(1);
+      119 |   expect(new Set(all.map((r) => r.requestId)).size).toBe(3);
+    > 120 |   expect(all.every((r) => r.status === 'ERROR' && r.attempts === 3 && r.original === 'ERROR')).toBeTruthy();
+          |                                                                                                ^
+      121 | });
+      122 |
+      123 | async function fillTo(P) { await L.pause(true); await L.fillNormal(await L.as('staff1'), P); }
+        at /e2e/src/tests/04-queue.spec.js:120:96
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../out/test-results-results-rerun/04-queue-TC-G5-4-·-ส่งรายก-952ae-ได้เป็นรายการใหม่-G5-FR-23-/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6 failed
+    02-rules.spec.js:19:3 › TC-R1-2 · "[[neg:80]] ส่งช้า" → ALERT ──────────────────────────────────
+    02-rules.spec.js:19:3 › TC-R3-2 · "[[pos:50]] ใช้ได้" → OK ─────────────────────────────────────
+    02-rules.spec.js:19:3 › TC-R3-5 · "[[neu:50]] ใช้ได้" → OK ─────────────────────────────────────
+    04-queue.spec.js:77:1 › TC-G5-2 · poison: ล้มเหลวครบ 3 → ERROR attempts=3 ไม่มีคำตอบ (G5 FR-11 V10) 
+    04-queue.spec.js:89:1 › TC-G5-3 · ชุดผสม fail2 + poison + ปกติ 5: รายการอื่นได้ผลครบ attempts=1 (G5 V10 D-G5-3) 
+    04-queue.spec.js:101:1 › TC-G5-4 · ส่งรายการ ERROR ใหม่ได้เป็นรายการใหม่ (G5 FR-23) ────────────
+  1 passed (31.7s)

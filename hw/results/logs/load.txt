@@ -1,0 +1,2 @@
+[2026-12-23T06:01:13Z] phase=load
+/root/hw/app/ai/serve/launch_vllm_2gpu.sh: line 48: /root/hw/app/ai/serve/stop_replica.sh: Permission denied

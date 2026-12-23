@@ -1,0 +1,23 @@
+== 1) GPU
+GPU 0: NVIDIA GeForce RTX 3090 (UUID: GPU-23bad171-5887-5f87-0667-d75ca4a167cc)
+GPU 1: NVIDIA GeForce RTX 3090 (UUID: GPU-e2ccd895-3395-1557-f153-b345d9eb4821)
+0, GPU-23bad171-5887-5f87-0667-d75ca4a167cc, NVIDIA GeForce RTX 3090, 24576 MiB
+1, GPU-e2ccd895-3395-1557-f153-b345d9eb4821, NVIDIA GeForce RTX 3090, 24576 MiB
+== 2) apt
+== 3) pip (ใช้ uv ถ้ามี เพื่อความเร็ว)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+torch 2.14.0+cu130 cuda True devices 2 transformers 5.25.1 peft 0.22.0 vllm 0.35.0
+== 4) ดาวน์โหลดโมเดลและข้อมูล
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 16.93it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 16.92it/s]
+train 21628
+validation 2404
+== 5) split.json + DATA-CARD.md
+train 21628 val 2404 | selected 8000/800 | truncated 189/21 | seed 4035676113
+train selected: {'neu': 4411, 'pos': 1399, 'neg': 2018, 'q': 172} | val selected: {'neg': 226, 'pos': 157, 'neu': 403, 'q': 14}
+total 820
+drwxr-xr-x 2 root root     77 Dec 23 05:03 .
+drwxr-xr-x 5 root root     65 Dec 23 04:30 ..
+-rw-r--r-- 1 root root   4017 Dec 23 05:03 DATA-CARD.md
+-rw-r--r-- 1 root root   2766 Dec 23 04:32 prompt.md
+-rw-r--r-- 1 root root 830695 Dec 23 05:03 split.json
+setup เสร็จ · ถัดไป: bash /root/hw/app/ai/run_all_remote.sh train   (หรือรัน --bench-only ก่อน ดู RUNBOOK.md)

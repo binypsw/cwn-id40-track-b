@@ -141,6 +141,8 @@ test('TC-G9-5 · ก่อนแก้ 30.0 แดง → reviewer แก้ ALE
     await page.getByTestId('override-reason').fill('ตรวจทานแล้วไม่ใช่เรื่องร้ายแรง');
     await page.getByTestId('override-submit').click();
     await expect(page.getByTestId('override-submit')).toHaveCount(0);
+    // รอให้รายการเพิ่งแก้ออกจากชุด ALERT ก่อนแก้รายการถัดไป (กันแก้แถวเดิมซ้ำเมื่อ UI ยังไม่รีเฟรช · พบ flaky รอบ rev.2 2026-12-23)
+    await expect(page.locator('[data-testid="result-row"][data-status="ALERT"]')).toHaveCount(6 - i);
   }
   expect(await reportOf(page, 'U1')).toMatchObject({ okRate: '60.0', alert: 'none', nOk: '6', nAlert: '4' });
 });

@@ -1,0 +1,21 @@
+[2026-12-23T06:54:38Z] phase=eval
+gpu0 port 8001 max-num-seqs 256 pid 29696 (log /root/hw/results/serving/vllm_logs/vllm_gpu0_8001.log)
+gpu1 port 8002 max-num-seqs 256 pid 29698 (log /root/hw/results/serving/vllm_logs/vllm_gpu1_8002.log)
+port 8001 พร้อม
+port 8002 พร้อม
+ตรวจ GPU: nvidia-smi --query-gpu=index,memory.used --format=csv
+nginx (nginx.conf) พร้อม
+wrote 800 lines to /root/hw/results/train/val_predictions_baseline.jsonl (answer=null: 0)
+{"macro_f1": 0.456, "recall_neg": 0.726, "accuracy_pct": 52.0, "f1_per_class": {"pos": 0.426, "neu": 0.514, "neg": 0.71, "q": 0.174}, "n": 800}
+wrote 800 lines to /root/hw/results/train/val_predictions_trained.jsonl (answer=null: 0)
+{"macro_f1": 0.602, "recall_neg": 0.748, "accuracy_pct": 69.8, "f1_per_class": {"pos": 0.563, "neu": 0.738, "neg": 0.754, "q": 0.353}, "n": 800}
+wrote 200 lines to /root/hw/results/quality/baseline_predictions.jsonl (answer=null: 0)
+wrote 200 lines to /root/hw/results/quality/predictions.jsonl (answer=null: 0)
+nginx_access.log: 2001 บรรทัด (request_id ซ้ำ 0)
+K7 baseline_predictions.jsonl: แถว 200 · request_id 200 · ไม่พบใน log 0 · x_upstream ไม่ตรง 0 · เวลาต่าง > 2.0s 0 · request_id ซ้ำในไฟล์ 0
+K9 baseline_predictions.jsonl: answer=null 0/200 · คำนวณซ้ำไม่ตรง 0 · conf ต่างกัน 19 ค่า · logprob ต่างกัน 60 ค่า
+K8 baseline_predictions.jsonl: สัดส่วนต่อ upstream 8001=49.5% 8002=50.5%
+K7 predictions.jsonl: แถว 200 · request_id 200 · ไม่พบใน log 0 · x_upstream ไม่ตรง 0 · เวลาต่าง > 2.0s 0 · request_id ซ้ำในไฟล์ 0
+K9 predictions.jsonl: answer=null 0/200 · คำนวณซ้ำไม่ตรง 0 · conf ต่างกัน 59 ค่า · logprob ต่างกัน 211 ค่า
+K8 predictions.jsonl: สัดส่วนต่อ upstream 8001=49.5% 8002=50.5%
+RESULT: PASS

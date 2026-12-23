@@ -1,0 +1,529 @@
+{
+  "config": {
+    "configFile": "/e2e/src/playwright.config.js",
+    "rootDir": "/e2e/src/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/out/results-rerun.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 15000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/out/test-results-results-rerun",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "",
+        "name": "",
+        "testDir": "/e2e/src/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 150000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "version": "1.49.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "02-rules.spec.js",
+      "file": "02-rules.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-R1-2 · \"[[neg:80]] ส่งช้า\" → ALERT",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "status": "failed",
+                  "duration": 3000,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n    at /e2e/src/tests/02-rules.spec.js:22:22",
+                    "matcherResult": {
+                      "actual": "WARN",
+                      "expected": "ALERT",
+                      "message": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m",
+                      "name": "toBe",
+                      "pass": false
+                    },
+                    "location": {
+                      "file": "/e2e/src/tests/02-rules.spec.js",
+                      "column": 22,
+                      "line": 22
+                    },
+                    "snippet": "  20 |     await L.loginOk(page, 'staff1');\n  21 |     const r = await L.statusOf(page, text);\n> 22 |     expect(r.status).toBe(exp);\n     |                      ^\n  23 |     expect(r.original).toBe(exp);\n  24 |     expect(r.attempts).toBe(1);\n  25 |     expect(r.requestId).toBeTruthy();"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/e2e/src/tests/02-rules.spec.js",
+                        "column": 22,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n\n  20 |     await L.loginOk(page, 'staff1');\n  21 |     const r = await L.statusOf(page, text);\n> 22 |     expect(r.status).toBe(exp);\n     |                      ^\n  23 |     expect(r.original).toBe(exp);\n  24 |     expect(r.attempts).toBe(1);\n  25 |     expect(r.requestId).toBeTruthy();\n    at /e2e/src/tests/02-rules.spec.js:22:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:43:29.317Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-rerun/02-rules-TC-R1-2-·-neg-80-ส่งช้า-→-ALERT/video.webm"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/e2e/src/tests/02-rules.spec.js",
+                    "column": 22,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "89651aa0c579629e245a-8c22a628ea3c8dff6e0b",
+          "file": "02-rules.spec.js",
+          "line": 19,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-2 · \"[[pos:50]] ใช้ได้\" → OK",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "status": "failed",
+                  "duration": 2863,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n    at /e2e/src/tests/02-rules.spec.js:22:22",
+                    "matcherResult": {
+                      "actual": "WARN",
+                      "expected": "OK",
+                      "message": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m",
+                      "name": "toBe",
+                      "pass": false
+                    },
+                    "location": {
+                      "file": "/e2e/src/tests/02-rules.spec.js",
+                      "column": 22,
+                      "line": 22
+                    },
+                    "snippet": "  20 |     await L.loginOk(page, 'staff1');\n  21 |     const r = await L.statusOf(page, text);\n> 22 |     expect(r.status).toBe(exp);\n     |                      ^\n  23 |     expect(r.original).toBe(exp);\n  24 |     expect(r.attempts).toBe(1);\n  25 |     expect(r.requestId).toBeTruthy();"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/e2e/src/tests/02-rules.spec.js",
+                        "column": 22,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n\n  20 |     await L.loginOk(page, 'staff1');\n  21 |     const r = await L.statusOf(page, text);\n> 22 |     expect(r.status).toBe(exp);\n     |                      ^\n  23 |     expect(r.original).toBe(exp);\n  24 |     expect(r.attempts).toBe(1);\n  25 |     expect(r.requestId).toBeTruthy();\n    at /e2e/src/tests/02-rules.spec.js:22:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:43:33.758Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-rerun/02-rules-TC-R3-2-·-pos-50-ใช้ได้-→-OK/video.webm"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/e2e/src/tests/02-rules.spec.js",
+                    "column": 22,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "89651aa0c579629e245a-9b38721fc940b8eb7593",
+          "file": "02-rules.spec.js",
+          "line": 19,
+          "column": 3
+        },
+        {
+          "title": "TC-R3-5 · \"[[neu:50]] ใช้ได้\" → OK",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "status": "failed",
+                  "duration": 2915,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n    at /e2e/src/tests/02-rules.spec.js:22:22",
+                    "matcherResult": {
+                      "actual": "WARN",
+                      "expected": "OK",
+                      "message": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m",
+                      "name": "toBe",
+                      "pass": false
+                    },
+                    "location": {
+                      "file": "/e2e/src/tests/02-rules.spec.js",
+                      "column": 22,
+                      "line": 22
+                    },
+                    "snippet": "  20 |     await L.loginOk(page, 'staff1');\n  21 |     const r = await L.statusOf(page, text);\n> 22 |     expect(r.status).toBe(exp);\n     |                      ^\n  23 |     expect(r.original).toBe(exp);\n  24 |     expect(r.attempts).toBe(1);\n  25 |     expect(r.requestId).toBeTruthy();"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/e2e/src/tests/02-rules.spec.js",
+                        "column": 22,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n\n  20 |     await L.loginOk(page, 'staff1');\n  21 |     const r = await L.statusOf(page, text);\n> 22 |     expect(r.status).toBe(exp);\n     |                      ^\n  23 |     expect(r.original).toBe(exp);\n  24 |     expect(r.attempts).toBe(1);\n  25 |     expect(r.requestId).toBeTruthy();\n    at /e2e/src/tests/02-rules.spec.js:22:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:43:38.145Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-rerun/02-rules-TC-R3-5-·-neu-50-ใช้ได้-→-OK/video.webm"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/e2e/src/tests/02-rules.spec.js",
+                    "column": 22,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "89651aa0c579629e245a-6a5f2dd737c83e5cf15b",
+          "file": "02-rules.spec.js",
+          "line": 19,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "04-queue.spec.js",
+      "file": "04-queue.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G5-1 · fail2: ล้มเหลว 2 ครั้งแล้วสำเร็จครั้งที่ 3 → ผลปกติ attempts=3 (G5 V10 FR-12)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "status": "passed",
+                  "duration": 3036,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:43:42.460Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-rerun/04-queue-TC-G5-1-·-fail2-ล-5f02a-ติ-attempts-3-G5-V10-FR-12-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fca589a95e94cbebbb86-2bd468b8e630980d5679",
+          "file": "04-queue.spec.js",
+          "line": 70,
+          "column": 1
+        },
+        {
+          "title": "TC-G5-2 · poison: ล้มเหลวครบ 3 → ERROR attempts=3 ไม่มีคำตอบ (G5 FR-11 V10)",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "status": "failed",
+                  "duration": 2787,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m3\u001b[39m\nReceived: \u001b[31m4\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m3\u001b[39m\nReceived: \u001b[31m4\u001b[39m\n    at /e2e/src/tests/04-queue.spec.js:81:54",
+                    "matcherResult": {
+                      "actual": 4,
+                      "expected": 3,
+                      "message": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m3\u001b[39m\nReceived: \u001b[31m4\u001b[39m",
+                      "name": "toBe",
+                      "pass": false
+                    },
+                    "location": {
+                      "file": "/e2e/src/tests/04-queue.spec.js",
+                      "column": 54,
+                      "line": 81
+                    },
+                    "snippet": "  79 |   await L.loginOk(page, 'staff1');\n  80 |   const r = await L.statusOf(page, '[[neg:90]] ส่งช้า poison');\n> 81 |   expect(r.status).toBe('ERROR'); expect(r.attempts).toBe(3);\n     |                                                      ^\n  82 |   expect(r.label).toBe(''); expect(r.conf).toBe('');\n  83 |   await page.waitForTimeout(4000);   // ต้องไม่มีครั้งที่ 4\n  84 |   const it = (await s1.results())[0];"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/e2e/src/tests/04-queue.spec.js",
+                        "column": 54,
+                        "line": 81
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m3\u001b[39m\nReceived: \u001b[31m4\u001b[39m\n\n  79 |   await L.loginOk(page, 'staff1');\n  80 |   const r = await L.statusOf(page, '[[neg:90]] ส่งช้า poison');\n> 81 |   expect(r.status).toBe('ERROR'); expect(r.attempts).toBe(3);\n     |                                                      ^\n  82 |   expect(r.label).toBe(''); expect(r.conf).toBe('');\n  83 |   await page.waitForTimeout(4000);   // ต้องไม่มีครั้งที่ 4\n  84 |   const it = (await s1.results())[0];\n    at /e2e/src/tests/04-queue.spec.js:81:54"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:43:45.628Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-rerun/04-queue-TC-G5-2-·-poison--8ec1d--3-ไม่มีคำตอบ-G5-FR-11-V10-/video.webm"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/e2e/src/tests/04-queue.spec.js",
+                    "column": 54,
+                    "line": 81
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fca589a95e94cbebbb86-c01322ace54cdbd8d2b5",
+          "file": "04-queue.spec.js",
+          "line": 77,
+          "column": 1
+        },
+        {
+          "title": "TC-G5-3 · ชุดผสม fail2 + poison + ปกติ 5: รายการอื่นได้ผลครบ attempts=1 (G5 V10 D-G5-3)",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "status": "failed",
+                  "duration": 2694,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m3\u001b[39m\nReceived:    \u001b[31m4\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m3\u001b[39m\nReceived:    \u001b[31m4\u001b[39m\n    at /e2e/src/tests/04-queue.spec.js:98:52",
+                    "matcherResult": {
+                      "message": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m3\u001b[39m\nReceived:    \u001b[31m4\u001b[39m",
+                      "pass": false
+                    },
+                    "location": {
+                      "file": "/e2e/src/tests/04-queue.spec.js",
+                      "column": 52,
+                      "line": 98
+                    },
+                    "snippet": "   96 |   expect(rows.find((r) => r.text.includes('fail2')).attempts).toBe(3);\n   97 |   expect(rows.find((r) => r.text.includes('fail2')).status).toBe('ALERT');   // QA-21 ผลสุดท้ายของ fail2\n>  98 |   expect(Math.max(...rows.map((r) => r.attempts))).toBeLessThanOrEqual(3);\n      |                                                    ^\n   99 | });\n  100 |\n  101 | test('TC-G5-4 · ส่งรายการ ERROR ใหม่ได้เป็นรายการใหม่ (G5 FR-23)', async ({ page }) => {"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/e2e/src/tests/04-queue.spec.js",
+                        "column": 52,
+                        "line": 98
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m3\u001b[39m\nReceived:    \u001b[31m4\u001b[39m\n\n   96 |   expect(rows.find((r) => r.text.includes('fail2')).attempts).toBe(3);\n   97 |   expect(rows.find((r) => r.text.includes('fail2')).status).toBe('ALERT');   // QA-21 ผลสุดท้ายของ fail2\n>  98 |   expect(Math.max(...rows.map((r) => r.attempts))).toBeLessThanOrEqual(3);\n      |                                                    ^\n   99 | });\n  100 |\n  101 | test('TC-G5-4 · ส่งรายการ ERROR ใหม่ได้เป็นรายการใหม่ (G5 FR-23)', async ({ page }) => {\n    at /e2e/src/tests/04-queue.spec.js:98:52"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:43:49.635Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-rerun/04-queue-TC-G5-3-·-ชุดผสม--48486-บ-attempts-1-G5-V10-D-G5-3-/video.webm"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/e2e/src/tests/04-queue.spec.js",
+                    "column": 52,
+                    "line": 98
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fca589a95e94cbebbb86-2cb2c2d9188181fb6d4c",
+          "file": "04-queue.spec.js",
+          "line": 89,
+          "column": 1
+        },
+        {
+          "title": "TC-G5-4 · ส่งรายการ ERROR ใหม่ได้เป็นรายการใหม่ (G5 FR-23)",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "status": "failed",
+                  "duration": 5061,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /e2e/src/tests/04-queue.spec.js:120:96",
+                    "matcherResult": {
+                      "message": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                      "pass": false
+                    },
+                    "location": {
+                      "file": "/e2e/src/tests/04-queue.spec.js",
+                      "column": 96,
+                      "line": 120
+                    },
+                    "snippet": "  118 |   expect(new Set(all.map((r) => r.text)).size).toBe(1);\n  119 |   expect(new Set(all.map((r) => r.requestId)).size).toBe(3);\n> 120 |   expect(all.every((r) => r.status === 'ERROR' && r.attempts === 3 && r.original === 'ERROR')).toBeTruthy();\n      |                                                                                                ^\n  121 | });\n  122 |\n  123 | async function fillTo(P) { await L.pause(true); await L.fillNormal(await L.as('staff1'), P); }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/e2e/src/tests/04-queue.spec.js",
+                        "column": 96,
+                        "line": 120
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  118 |   expect(new Set(all.map((r) => r.text)).size).toBe(1);\n  119 |   expect(new Set(all.map((r) => r.requestId)).size).toBe(3);\n> 120 |   expect(all.every((r) => r.status === 'ERROR' && r.attempts === 3 && r.original === 'ERROR')).toBeTruthy();\n      |                                                                                                ^\n  121 | });\n  122 |\n  123 | async function fillTo(P) { await L.pause(true); await L.fillNormal(await L.as('staff1'), P); }\n    at /e2e/src/tests/04-queue.spec.js:120:96"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:43:53.688Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-rerun/04-queue-TC-G5-4-·-ส่งรายก-952ae-ได้เป็นรายการใหม่-G5-FR-23-/video.webm"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/e2e/src/tests/04-queue.spec.js",
+                    "column": 96,
+                    "line": 120
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "fca589a95e94cbebbb86-50fcacc64f51a2cd5545",
+          "file": "04-queue.spec.js",
+          "line": 101,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-22T17:43:27.253Z",
+    "duration": 31716.832000000002,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 6,
+    "flaky": 0
+  }
+}

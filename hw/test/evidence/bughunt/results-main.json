@@ -75,12 +75,12 @@
                 {
                   "workerIndex": 0,
                   "status": "passed",
-                  "duration": 3421,
+                  "duration": 4598,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:40:59.796Z",
+                  "startTime": "2026-12-22T17:35:30.684Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -113,12 +113,12 @@
                 {
                   "workerIndex": 0,
                   "status": "passed",
-                  "duration": 690,
+                  "duration": 865,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:03.431Z",
+                  "startTime": "2026-12-22T17:35:35.653Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -151,12 +151,12 @@
                 {
                   "workerIndex": 0,
                   "status": "passed",
-                  "duration": 1297,
+                  "duration": 1997,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:04.129Z",
+                  "startTime": "2026-12-22T17:35:36.535Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -189,12 +189,12 @@
                 {
                   "workerIndex": 0,
                   "status": "passed",
-                  "duration": 1027,
+                  "duration": 1776,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:05.438Z",
+                  "startTime": "2026-12-22T17:35:38.545Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -209,7 +209,7 @@
           ],
           "id": "d9973a9a1996ffe4dced-ec863c22ba99b5e7bfa2",
           "file": "01-auth-rbac.spec.js",
-          "line": 41,
+          "line": 45,
           "column": 1
         },
         {
@@ -227,12 +227,12 @@
                 {
                   "workerIndex": 0,
                   "status": "passed",
-                  "duration": 2604,
+                  "duration": 3178,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:06.474Z",
+                  "startTime": "2026-12-22T17:35:40.336Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -247,7 +247,7 @@
           ],
           "id": "d9973a9a1996ffe4dced-496f9214d7883b7a25c6",
           "file": "01-auth-rbac.spec.js",
-          "line": 61,
+          "line": 65,
           "column": 1
         },
         {
@@ -265,12 +265,12 @@
                 {
                   "workerIndex": 0,
                   "status": "passed",
-                  "duration": 1156,
+                  "duration": 1926,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:09.087Z",
+                  "startTime": "2026-12-22T17:35:43.525Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -285,7 +285,7 @@
           ],
           "id": "d9973a9a1996ffe4dced-814b8ce6d042da08c9f8",
           "file": "01-auth-rbac.spec.js",
-          "line": 82,
+          "line": 86,
           "column": 1
         },
         {
@@ -303,12 +303,12 @@
                 {
                   "workerIndex": 0,
                   "status": "passed",
-                  "duration": 1549,
+                  "duration": 2311,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:10.253Z",
+                  "startTime": "2026-12-22T17:35:45.469Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -323,7 +323,7 @@
           ],
           "id": "d9973a9a1996ffe4dced-4c69e0b62d984de1e61e",
           "file": "01-auth-rbac.spec.js",
-          "line": 94,
+          "line": 98,
           "column": 1
         },
         {
@@ -341,12 +341,12 @@
                 {
                   "workerIndex": 0,
                   "status": "passed",
-                  "duration": 1845,
+                  "duration": 2064,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:11.811Z",
+                  "startTime": "2026-12-22T17:35:47.792Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -361,7 +361,7 @@
           ],
           "id": "d9973a9a1996ffe4dced-8798efc06b10b1a413a8",
           "file": "01-auth-rbac.spec.js",
-          "line": 114,
+          "line": 119,
           "column": 1
         },
         {
@@ -379,12 +379,12 @@
                 {
                   "workerIndex": 0,
                   "status": "passed",
-                  "duration": 2398,
+                  "duration": 2960,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:13.665Z",
+                  "startTime": "2026-12-22T17:35:49.868Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -399,7 +399,7 @@
           ],
           "id": "d9973a9a1996ffe4dced-5c0ad6c1453b0c18b2ac",
           "file": "01-auth-rbac.spec.js",
-          "line": 124,
+          "line": 129,
           "column": 1
         }
       ]
@@ -425,12 +425,12 @@
                 {
                   "workerIndex": 0,
                   "status": "passed",
-                  "duration": 2246,
+                  "duration": 2541,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:16.086Z",
+                  "startTime": "2026-12-22T17:35:52.869Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -445,7 +445,7 @@
           ],
           "id": "89651aa0c579629e245a-a29720ea3d9bbcc49e36",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -463,10 +463,10 @@
                 {
                   "workerIndex": 0,
                   "status": "failed",
-                  "duration": 2224,
+                  "duration": 2559,
                   "error": {
                     "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n    at /e2e/src/tests/02-rules.spec.js:21:22",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n    at /e2e/src/tests/02-rules.spec.js:22:22",
                     "matcherResult": {
                       "actual": "WARN",
                       "expected": "ALERT",
@@ -477,24 +477,24 @@
                     "location": {
                       "file": "/e2e/src/tests/02-rules.spec.js",
                       "column": 22,
-                      "line": 21
+                      "line": 22
                     },
-                    "snippet": "  19 |     await L.loginOk(page, 'staff1');\n  20 |     const r = await L.statusOf(page, text);\n> 21 |     expect(r.status).toBe(exp);\n     |                      ^\n  22 |     expect(r.original).toBe(exp);\n  23 |     expect(r.attempts).toBe(1);\n  24 |     expect(r.requestId).toBeTruthy();"
+                    "snippet": "  20 |     await L.loginOk(page, 'staff1');\n  21 |     const r = await L.statusOf(page, text);\n> 22 |     expect(r.status).toBe(exp);\n     |                      ^\n  23 |     expect(r.original).toBe(exp);\n  24 |     expect(r.attempts).toBe(1);\n  25 |     expect(r.requestId).toBeTruthy();"
                   },
                   "errors": [
                     {
                       "location": {
                         "file": "/e2e/src/tests/02-rules.spec.js",
                         "column": 22,
-                        "line": 21
+                        "line": 22
                       },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n\n  19 |     await L.loginOk(page, 'staff1');\n  20 |     const r = await L.statusOf(page, text);\n> 21 |     expect(r.status).toBe(exp);\n     |                      ^\n  22 |     expect(r.original).toBe(exp);\n  23 |     expect(r.attempts).toBe(1);\n  24 |     expect(r.requestId).toBeTruthy();\n    at /e2e/src/tests/02-rules.spec.js:21:22"
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"ALERT\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n\n  20 |     await L.loginOk(page, 'staff1');\n  21 |     const r = await L.statusOf(page, text);\n> 22 |     expect(r.status).toBe(exp);\n     |                      ^\n  23 |     expect(r.original).toBe(exp);\n  24 |     expect(r.attempts).toBe(1);\n  25 |     expect(r.requestId).toBeTruthy();\n    at /e2e/src/tests/02-rules.spec.js:22:22"
                     }
                   ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:18.337Z",
+                  "startTime": "2026-12-22T17:35:55.423Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -505,7 +505,7 @@
                   "errorLocation": {
                     "file": "/e2e/src/tests/02-rules.spec.js",
                     "column": 22,
-                    "line": 21
+                    "line": 22
                   }
                 }
               ],
@@ -514,7 +514,7 @@
           ],
           "id": "89651aa0c579629e245a-8c22a628ea3c8dff6e0b",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -532,12 +532,12 @@
                 {
                   "workerIndex": 1,
                   "status": "passed",
-                  "duration": 2314,
+                  "duration": 2711,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:21.198Z",
+                  "startTime": "2026-12-22T17:35:59.179Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -552,7 +552,7 @@
           ],
           "id": "89651aa0c579629e245a-5371fb6bc2331fe164b3",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -570,12 +570,12 @@
                 {
                   "workerIndex": 1,
                   "status": "passed",
-                  "duration": 2214,
+                  "duration": 2613,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:23.600Z",
+                  "startTime": "2026-12-22T17:36:02.041Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -590,7 +590,7 @@
           ],
           "id": "89651aa0c579629e245a-636fca565ad24ffd432c",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -608,12 +608,12 @@
                 {
                   "workerIndex": 1,
                   "status": "passed",
-                  "duration": 2215,
+                  "duration": 2684,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:25.822Z",
+                  "startTime": "2026-12-22T17:36:04.673Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -628,7 +628,7 @@
           ],
           "id": "89651aa0c579629e245a-03ff9c9e34426874880b",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -646,12 +646,12 @@
                 {
                   "workerIndex": 1,
                   "status": "passed",
-                  "duration": 2227,
+                  "duration": 2572,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:28.047Z",
+                  "startTime": "2026-12-22T17:36:07.372Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -666,7 +666,7 @@
           ],
           "id": "89651aa0c579629e245a-162ec4800b97cd4b731c",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -684,12 +684,12 @@
                 {
                   "workerIndex": 1,
                   "status": "passed",
-                  "duration": 2221,
+                  "duration": 2648,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:30.283Z",
+                  "startTime": "2026-12-22T17:36:09.959Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -704,7 +704,7 @@
           ],
           "id": "89651aa0c579629e245a-33160b63f361a4889cf0",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -722,12 +722,12 @@
                 {
                   "workerIndex": 1,
                   "status": "passed",
-                  "duration": 2213,
+                  "duration": 2632,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:32.512Z",
+                  "startTime": "2026-12-22T17:36:12.618Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -742,7 +742,83 @@
           ],
           "id": "89651aa0c579629e245a-c6464bcf635c349021dc",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-4 · \"[[q:0]] คำถาม\" → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "status": "passed",
+                  "duration": 2464,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:36:15.264Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-main/02-rules-TC-R2-4-·-q-0-คำถาม-→-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "89651aa0c579629e245a-5e4c8124981caa51b5b9",
+          "file": "02-rules.spec.js",
+          "line": 19,
+          "column": 3
+        },
+        {
+          "title": "TC-R2-5 · \"[[q:100]] คำถาม\" → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "status": "passed",
+                  "duration": 2718,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:36:17.738Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-main/02-rules-TC-R2-5-·-q-100-คำถาม-→-WARN/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "89651aa0c579629e245a-f7e6e940afdfed9841c8",
+          "file": "02-rules.spec.js",
+          "line": 19,
           "column": 3
         },
         {
@@ -760,12 +836,12 @@
                 {
                   "workerIndex": 1,
                   "status": "passed",
-                  "duration": 2205,
+                  "duration": 2603,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:34.736Z",
+                  "startTime": "2026-12-22T17:36:20.468Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -780,7 +856,7 @@
           ],
           "id": "89651aa0c579629e245a-d6faebca895bc657106a",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -798,10 +874,10 @@
                 {
                   "workerIndex": 1,
                   "status": "failed",
-                  "duration": 2286,
+                  "duration": 2505,
                   "error": {
                     "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n    at /e2e/src/tests/02-rules.spec.js:21:22",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n    at /e2e/src/tests/02-rules.spec.js:22:22",
                     "matcherResult": {
                       "actual": "WARN",
                       "expected": "OK",
@@ -812,24 +888,24 @@
                     "location": {
                       "file": "/e2e/src/tests/02-rules.spec.js",
                       "column": 22,
-                      "line": 21
+                      "line": 22
                     },
-                    "snippet": "  19 |     await L.loginOk(page, 'staff1');\n  20 |     const r = await L.statusOf(page, text);\n> 21 |     expect(r.status).toBe(exp);\n     |                      ^\n  22 |     expect(r.original).toBe(exp);\n  23 |     expect(r.attempts).toBe(1);\n  24 |     expect(r.requestId).toBeTruthy();"
+                    "snippet": "  20 |     await L.loginOk(page, 'staff1');\n  21 |     const r = await L.statusOf(page, text);\n> 22 |     expect(r.status).toBe(exp);\n     |                      ^\n  23 |     expect(r.original).toBe(exp);\n  24 |     expect(r.attempts).toBe(1);\n  25 |     expect(r.requestId).toBeTruthy();"
                   },
                   "errors": [
                     {
                       "location": {
                         "file": "/e2e/src/tests/02-rules.spec.js",
                         "column": 22,
-                        "line": 21
+                        "line": 22
                       },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n\n  19 |     await L.loginOk(page, 'staff1');\n  20 |     const r = await L.statusOf(page, text);\n> 21 |     expect(r.status).toBe(exp);\n     |                      ^\n  22 |     expect(r.original).toBe(exp);\n  23 |     expect(r.attempts).toBe(1);\n  24 |     expect(r.requestId).toBeTruthy();\n    at /e2e/src/tests/02-rules.spec.js:21:22"
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n\n  20 |     await L.loginOk(page, 'staff1');\n  21 |     const r = await L.statusOf(page, text);\n> 22 |     expect(r.status).toBe(exp);\n     |                      ^\n  23 |     expect(r.original).toBe(exp);\n  24 |     expect(r.attempts).toBe(1);\n  25 |     expect(r.requestId).toBeTruthy();\n    at /e2e/src/tests/02-rules.spec.js:22:22"
                     }
                   ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:36.949Z",
+                  "startTime": "2026-12-22T17:36:23.088Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -840,7 +916,7 @@
                   "errorLocation": {
                     "file": "/e2e/src/tests/02-rules.spec.js",
                     "column": 22,
-                    "line": 21
+                    "line": 22
                   }
                 }
               ],
@@ -849,7 +925,7 @@
           ],
           "id": "89651aa0c579629e245a-9b38721fc940b8eb7593",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -867,12 +943,12 @@
                 {
                   "workerIndex": 2,
                   "status": "passed",
-                  "duration": 2321,
+                  "duration": 2683,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:39.918Z",
+                  "startTime": "2026-12-22T17:36:26.757Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -887,7 +963,7 @@
           ],
           "id": "89651aa0c579629e245a-fb88a7e6f5bb71ede8a6",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -905,12 +981,12 @@
                 {
                   "workerIndex": 2,
                   "status": "passed",
-                  "duration": 2234,
+                  "duration": 2611,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:42.335Z",
+                  "startTime": "2026-12-22T17:36:29.571Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -925,7 +1001,7 @@
           ],
           "id": "89651aa0c579629e245a-cebb150a4203aa380ef2",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -943,10 +1019,10 @@
                 {
                   "workerIndex": 2,
                   "status": "failed",
-                  "duration": 2244,
+                  "duration": 2666,
                   "error": {
                     "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n    at /e2e/src/tests/02-rules.spec.js:21:22",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n    at /e2e/src/tests/02-rules.spec.js:22:22",
                     "matcherResult": {
                       "actual": "WARN",
                       "expected": "OK",
@@ -957,24 +1033,24 @@
                     "location": {
                       "file": "/e2e/src/tests/02-rules.spec.js",
                       "column": 22,
-                      "line": 21
+                      "line": 22
                     },
-                    "snippet": "  19 |     await L.loginOk(page, 'staff1');\n  20 |     const r = await L.statusOf(page, text);\n> 21 |     expect(r.status).toBe(exp);\n     |                      ^\n  22 |     expect(r.original).toBe(exp);\n  23 |     expect(r.attempts).toBe(1);\n  24 |     expect(r.requestId).toBeTruthy();"
+                    "snippet": "  20 |     await L.loginOk(page, 'staff1');\n  21 |     const r = await L.statusOf(page, text);\n> 22 |     expect(r.status).toBe(exp);\n     |                      ^\n  23 |     expect(r.original).toBe(exp);\n  24 |     expect(r.attempts).toBe(1);\n  25 |     expect(r.requestId).toBeTruthy();"
                   },
                   "errors": [
                     {
                       "location": {
                         "file": "/e2e/src/tests/02-rules.spec.js",
                         "column": 22,
-                        "line": 21
+                        "line": 22
                       },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n\n  19 |     await L.loginOk(page, 'staff1');\n  20 |     const r = await L.statusOf(page, text);\n> 21 |     expect(r.status).toBe(exp);\n     |                      ^\n  22 |     expect(r.original).toBe(exp);\n  23 |     expect(r.attempts).toBe(1);\n  24 |     expect(r.requestId).toBeTruthy();\n    at /e2e/src/tests/02-rules.spec.js:21:22"
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"OK\"\u001b[39m\nReceived: \u001b[31m\"WARN\"\u001b[39m\n\n  20 |     await L.loginOk(page, 'staff1');\n  21 |     const r = await L.statusOf(page, text);\n> 22 |     expect(r.status).toBe(exp);\n     |                      ^\n  23 |     expect(r.original).toBe(exp);\n  24 |     expect(r.attempts).toBe(1);\n  25 |     expect(r.requestId).toBeTruthy();\n    at /e2e/src/tests/02-rules.spec.js:22:22"
                     }
                   ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:44.578Z",
+                  "startTime": "2026-12-22T17:36:32.194Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -985,7 +1061,7 @@
                   "errorLocation": {
                     "file": "/e2e/src/tests/02-rules.spec.js",
                     "column": 22,
-                    "line": 21
+                    "line": 22
                   }
                 }
               ],
@@ -994,7 +1070,7 @@
           ],
           "id": "89651aa0c579629e245a-6a5f2dd737c83e5cf15b",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -1012,12 +1088,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2348,
+                  "duration": 2721,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:47.591Z",
+                  "startTime": "2026-12-22T17:36:36.178Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1032,7 +1108,7 @@
           ],
           "id": "89651aa0c579629e245a-f21585e809b9635b50ae",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -1050,12 +1126,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2242,
+                  "duration": 2687,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:50.037Z",
+                  "startTime": "2026-12-22T17:36:39.024Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1070,7 +1146,7 @@
           ],
           "id": "89651aa0c579629e245a-908416c1bb7c7bbf720a",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -1088,12 +1164,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2242,
+                  "duration": 2525,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:52.289Z",
+                  "startTime": "2026-12-22T17:36:41.724Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1108,7 +1184,7 @@
           ],
           "id": "89651aa0c579629e245a-49670a8e5e9a622c05dc",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -1126,12 +1202,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2215,
+                  "duration": 2692,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:54.544Z",
+                  "startTime": "2026-12-22T17:36:44.264Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1146,7 +1222,7 @@
           ],
           "id": "89651aa0c579629e245a-284956026eba2ff98e21",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -1164,12 +1240,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2264,
+                  "duration": 2711,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:56.767Z",
+                  "startTime": "2026-12-22T17:36:46.969Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1184,7 +1260,7 @@
           ],
           "id": "89651aa0c579629e245a-12cc0c36fb9b49a5ac0c",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -1202,12 +1278,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2224,
+                  "duration": 2614,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:41:59.040Z",
+                  "startTime": "2026-12-22T17:36:49.705Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1222,7 +1298,7 @@
           ],
           "id": "89651aa0c579629e245a-086561ac13b830b37335",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -1240,12 +1316,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2205,
+                  "duration": 2692,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:01.272Z",
+                  "startTime": "2026-12-22T17:36:52.332Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1260,7 +1336,7 @@
           ],
           "id": "89651aa0c579629e245a-b0ee346879d06f2bf37d",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -1278,12 +1354,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2208,
+                  "duration": 2674,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:03.486Z",
+                  "startTime": "2026-12-22T17:36:55.037Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1298,7 +1374,7 @@
           ],
           "id": "89651aa0c579629e245a-71b82b2180e1685019f1",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -1316,12 +1392,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2227,
+                  "duration": 2488,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:05.705Z",
+                  "startTime": "2026-12-22T17:36:57.726Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1336,7 +1412,7 @@
           ],
           "id": "89651aa0c579629e245a-33f70b0d65426b51860b",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -1354,12 +1430,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2211,
+                  "duration": 2548,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:07.941Z",
+                  "startTime": "2026-12-22T17:37:00.226Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1374,7 +1450,7 @@
           ],
           "id": "89651aa0c579629e245a-1772bee474936ddc2752",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -1392,12 +1468,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2181,
+                  "duration": 2718,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:10.161Z",
+                  "startTime": "2026-12-22T17:37:02.787Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1412,7 +1488,7 @@
           ],
           "id": "89651aa0c579629e245a-2a4015e68e4812fed21d",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -1430,12 +1506,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2254,
+                  "duration": 2478,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:12.352Z",
+                  "startTime": "2026-12-22T17:37:05.519Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1450,7 +1526,7 @@
           ],
           "id": "89651aa0c579629e245a-48328c4afaeb57767f25",
           "file": "02-rules.spec.js",
-          "line": 18,
+          "line": 19,
           "column": 3
         },
         {
@@ -1468,12 +1544,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2230,
+                  "duration": 2506,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:14.616Z",
+                  "startTime": "2026-12-22T17:37:08.009Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1488,7 +1564,7 @@
           ],
           "id": "89651aa0c579629e245a-fa7686a4a2c2da71e270",
           "file": "02-rules.spec.js",
-          "line": 32,
+          "line": 33,
           "column": 1
         },
         {
@@ -1506,12 +1582,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2272,
+                  "duration": 2619,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:16.855Z",
+                  "startTime": "2026-12-22T17:37:10.527Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1526,7 +1602,7 @@
           ],
           "id": "89651aa0c579629e245a-ef191fb75c079a8a508d",
           "file": "02-rules.spec.js",
-          "line": 40,
+          "line": 41,
           "column": 1
         },
         {
@@ -1544,12 +1620,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2312,
+                  "duration": 2687,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:19.132Z",
+                  "startTime": "2026-12-22T17:37:13.153Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1564,7 +1640,7 @@
           ],
           "id": "89651aa0c579629e245a-aed244b599c8e501ffc7",
           "file": "02-rules.spec.js",
-          "line": 52,
+          "line": 53,
           "column": 1
         }
       ]
@@ -1590,12 +1666,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 626,
+                  "duration": 970,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:21.467Z",
+                  "startTime": "2026-12-22T17:37:15.877Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1628,12 +1704,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2284,
+                  "duration": 2637,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:22.101Z",
+                  "startTime": "2026-12-22T17:37:16.859Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1666,12 +1742,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 3779,
+                  "duration": 4361,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:24.393Z",
+                  "startTime": "2026-12-22T17:37:19.509Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1704,12 +1780,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2346,
+                  "duration": 2689,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:28.182Z",
+                  "startTime": "2026-12-22T17:37:23.883Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1742,12 +1818,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2414,
+                  "duration": 2863,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:30.536Z",
+                  "startTime": "2026-12-22T17:37:26.586Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1780,12 +1856,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2516,
+                  "duration": 2796,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:32.959Z",
+                  "startTime": "2026-12-22T17:37:29.465Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1818,12 +1894,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 692,
+                  "duration": 872,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:35.487Z",
+                  "startTime": "2026-12-22T17:37:32.272Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1856,12 +1932,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 1278,
+                  "duration": 1518,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:36.188Z",
+                  "startTime": "2026-12-22T17:37:33.154Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1894,12 +1970,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 559,
+                  "duration": 738,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:37.474Z",
+                  "startTime": "2026-12-22T17:37:34.683Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1932,12 +2008,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 1794,
+                  "duration": 2095,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:38.043Z",
+                  "startTime": "2026-12-22T17:37:35.430Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -1970,12 +2046,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2846,
+                  "duration": 3313,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:39.846Z",
+                  "startTime": "2026-12-22T17:37:37.540Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2008,12 +2084,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2484,
+                  "duration": 2724,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:42.701Z",
+                  "startTime": "2026-12-22T17:37:40.867Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2054,12 +2130,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 3839,
+                  "duration": 4375,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:45.211Z",
+                  "startTime": "2026-12-22T17:37:43.628Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2092,12 +2168,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2376,
+                  "duration": 2616,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:49.058Z",
+                  "startTime": "2026-12-22T17:37:48.015Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2112,7 +2188,7 @@
           ],
           "id": "fca589a95e94cbebbb86-f6510600836a70635277",
           "file": "04-queue.spec.js",
-          "line": 33,
+          "line": 34,
           "column": 1
         },
         {
@@ -2130,12 +2206,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2237,
+                  "duration": 2519,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:51.444Z",
+                  "startTime": "2026-12-22T17:37:50.642Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2150,7 +2226,7 @@
           ],
           "id": "fca589a95e94cbebbb86-5da8f7478ad57e7ea105",
           "file": "04-queue.spec.js",
-          "line": 46,
+          "line": 47,
           "column": 1
         },
         {
@@ -2168,12 +2244,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2241,
+                  "duration": 2511,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:53.693Z",
+                  "startTime": "2026-12-22T17:37:53.175Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2188,7 +2264,7 @@
           ],
           "id": "fca589a95e94cbebbb86-6c23e6d4bd24fb3bfa1a",
           "file": "04-queue.spec.js",
-          "line": 51,
+          "line": 52,
           "column": 1
         },
         {
@@ -2206,12 +2282,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2219,
+                  "duration": 2509,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:55.945Z",
+                  "startTime": "2026-12-22T17:37:55.698Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2226,7 +2302,7 @@
           ],
           "id": "fca589a95e94cbebbb86-4f9ba7a13ebac5b54011",
           "file": "04-queue.spec.js",
-          "line": 56,
+          "line": 57,
           "column": 1
         },
         {
@@ -2244,12 +2320,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2289,
+                  "duration": 2634,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:42:58.175Z",
+                  "startTime": "2026-12-22T17:37:58.219Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2264,7 +2340,7 @@
           ],
           "id": "fca589a95e94cbebbb86-049e37fd6b8d2a717dd3",
           "file": "04-queue.spec.js",
-          "line": 62,
+          "line": 63,
           "column": 1
         },
         {
@@ -2282,12 +2358,12 @@
                 {
                   "workerIndex": 3,
                   "status": "passed",
-                  "duration": 2320,
+                  "duration": 2636,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:00.472Z",
+                  "startTime": "2026-12-22T17:38:00.866Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2302,7 +2378,7 @@
           ],
           "id": "fca589a95e94cbebbb86-2bd468b8e630980d5679",
           "file": "04-queue.spec.js",
-          "line": 69,
+          "line": 70,
           "column": 1
         },
         {
@@ -2320,10 +2396,10 @@
                 {
                   "workerIndex": 3,
                   "status": "failed",
-                  "duration": 2267,
+                  "duration": 2763,
                   "error": {
                     "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m3\u001b[39m\nReceived: \u001b[31m4\u001b[39m",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m3\u001b[39m\nReceived: \u001b[31m4\u001b[39m\n    at /e2e/src/tests/04-queue.spec.js:80:54",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m3\u001b[39m\nReceived: \u001b[31m4\u001b[39m\n    at /e2e/src/tests/04-queue.spec.js:81:54",
                     "matcherResult": {
                       "actual": 4,
                       "expected": 3,
@@ -2334,24 +2410,24 @@
                     "location": {
                       "file": "/e2e/src/tests/04-queue.spec.js",
                       "column": 54,
-                      "line": 80
+                      "line": 81
                     },
-                    "snippet": "  78 |   await L.loginOk(page, 'staff1');\n  79 |   const r = await L.statusOf(page, '[[neg:90]] ส่งช้า poison');\n> 80 |   expect(r.status).toBe('ERROR'); expect(r.attempts).toBe(3);\n     |                                                      ^\n  81 |   expect(r.label).toBe(''); expect(r.conf).toBe('');\n  82 |   await page.waitForTimeout(4000);   // ต้องไม่มีครั้งที่ 4\n  83 |   const it = (await s1.results())[0];"
+                    "snippet": "  79 |   await L.loginOk(page, 'staff1');\n  80 |   const r = await L.statusOf(page, '[[neg:90]] ส่งช้า poison');\n> 81 |   expect(r.status).toBe('ERROR'); expect(r.attempts).toBe(3);\n     |                                                      ^\n  82 |   expect(r.label).toBe(''); expect(r.conf).toBe('');\n  83 |   await page.waitForTimeout(4000);   // ต้องไม่มีครั้งที่ 4\n  84 |   const it = (await s1.results())[0];"
                   },
                   "errors": [
                     {
                       "location": {
                         "file": "/e2e/src/tests/04-queue.spec.js",
                         "column": 54,
-                        "line": 80
+                        "line": 81
                       },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m3\u001b[39m\nReceived: \u001b[31m4\u001b[39m\n\n  78 |   await L.loginOk(page, 'staff1');\n  79 |   const r = await L.statusOf(page, '[[neg:90]] ส่งช้า poison');\n> 80 |   expect(r.status).toBe('ERROR'); expect(r.attempts).toBe(3);\n     |                                                      ^\n  81 |   expect(r.label).toBe(''); expect(r.conf).toBe('');\n  82 |   await page.waitForTimeout(4000);   // ต้องไม่มีครั้งที่ 4\n  83 |   const it = (await s1.results())[0];\n    at /e2e/src/tests/04-queue.spec.js:80:54"
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m3\u001b[39m\nReceived: \u001b[31m4\u001b[39m\n\n  79 |   await L.loginOk(page, 'staff1');\n  80 |   const r = await L.statusOf(page, '[[neg:90]] ส่งช้า poison');\n> 81 |   expect(r.status).toBe('ERROR'); expect(r.attempts).toBe(3);\n     |                                                      ^\n  82 |   expect(r.label).toBe(''); expect(r.conf).toBe('');\n  83 |   await page.waitForTimeout(4000);   // ต้องไม่มีครั้งที่ 4\n  84 |   const it = (await s1.results())[0];\n    at /e2e/src/tests/04-queue.spec.js:81:54"
                     }
                   ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:02.802Z",
+                  "startTime": "2026-12-22T17:38:03.523Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2362,7 +2438,7 @@
                   "errorLocation": {
                     "file": "/e2e/src/tests/04-queue.spec.js",
                     "column": 54,
-                    "line": 80
+                    "line": 81
                   }
                 }
               ],
@@ -2371,7 +2447,7 @@
           ],
           "id": "fca589a95e94cbebbb86-c01322ace54cdbd8d2b5",
           "file": "04-queue.spec.js",
-          "line": 76,
+          "line": 77,
           "column": 1
         },
         {
@@ -2389,10 +2465,10 @@
                 {
                   "workerIndex": 4,
                   "status": "failed",
-                  "duration": 2317,
+                  "duration": 2533,
                   "error": {
                     "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m3\u001b[39m\nReceived:    \u001b[31m4\u001b[39m",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m3\u001b[39m\nReceived:    \u001b[31m4\u001b[39m\n    at /e2e/src/tests/04-queue.spec.js:96:52",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m3\u001b[39m\nReceived:    \u001b[31m4\u001b[39m\n    at /e2e/src/tests/04-queue.spec.js:98:52",
                     "matcherResult": {
                       "message": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m3\u001b[39m\nReceived:    \u001b[31m4\u001b[39m",
                       "pass": false
@@ -2400,24 +2476,24 @@
                     "location": {
                       "file": "/e2e/src/tests/04-queue.spec.js",
                       "column": 52,
-                      "line": 96
+                      "line": 98
                     },
-                    "snippet": "  94 |   expect(rows.find((r) => r.text.includes('poison')).status).toBe('ERROR');\n  95 |   expect(rows.find((r) => r.text.includes('fail2')).attempts).toBe(3);\n> 96 |   expect(Math.max(...rows.map((r) => r.attempts))).toBeLessThanOrEqual(3);\n     |                                                    ^\n  97 | });\n  98 |\n  99 | test('TC-G5-4 · ส่งรายการ ERROR ใหม่ได้เป็นรายการใหม่ (G5 FR-23)', async ({ page }) => {"
+                    "snippet": "   96 |   expect(rows.find((r) => r.text.includes('fail2')).attempts).toBe(3);\n   97 |   expect(rows.find((r) => r.text.includes('fail2')).status).toBe('ALERT');   // QA-21 ผลสุดท้ายของ fail2\n>  98 |   expect(Math.max(...rows.map((r) => r.attempts))).toBeLessThanOrEqual(3);\n      |                                                    ^\n   99 | });\n  100 |\n  101 | test('TC-G5-4 · ส่งรายการ ERROR ใหม่ได้เป็นรายการใหม่ (G5 FR-23)', async ({ page }) => {"
                   },
                   "errors": [
                     {
                       "location": {
                         "file": "/e2e/src/tests/04-queue.spec.js",
                         "column": 52,
-                        "line": 96
+                        "line": 98
                       },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m3\u001b[39m\nReceived:    \u001b[31m4\u001b[39m\n\n  94 |   expect(rows.find((r) => r.text.includes('poison')).status).toBe('ERROR');\n  95 |   expect(rows.find((r) => r.text.includes('fail2')).attempts).toBe(3);\n> 96 |   expect(Math.max(...rows.map((r) => r.attempts))).toBeLessThanOrEqual(3);\n     |                                                    ^\n  97 | });\n  98 |\n  99 | test('TC-G5-4 · ส่งรายการ ERROR ใหม่ได้เป็นรายการใหม่ (G5 FR-23)', async ({ page }) => {\n    at /e2e/src/tests/04-queue.spec.js:96:52"
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m3\u001b[39m\nReceived:    \u001b[31m4\u001b[39m\n\n   96 |   expect(rows.find((r) => r.text.includes('fail2')).attempts).toBe(3);\n   97 |   expect(rows.find((r) => r.text.includes('fail2')).status).toBe('ALERT');   // QA-21 ผลสุดท้ายของ fail2\n>  98 |   expect(Math.max(...rows.map((r) => r.attempts))).toBeLessThanOrEqual(3);\n      |                                                    ^\n   99 | });\n  100 |\n  101 | test('TC-G5-4 · ส่งรายการ ERROR ใหม่ได้เป็นรายการใหม่ (G5 FR-23)', async ({ page }) => {\n    at /e2e/src/tests/04-queue.spec.js:98:52"
                     }
                   ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:05.991Z",
+                  "startTime": "2026-12-22T17:38:07.677Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2428,7 +2504,7 @@
                   "errorLocation": {
                     "file": "/e2e/src/tests/04-queue.spec.js",
                     "column": 52,
-                    "line": 96
+                    "line": 98
                   }
                 }
               ],
@@ -2437,12 +2513,12 @@
           ],
           "id": "fca589a95e94cbebbb86-2cb2c2d9188181fb6d4c",
           "file": "04-queue.spec.js",
-          "line": 88,
+          "line": 89,
           "column": 1
         },
         {
           "title": "TC-G5-4 · ส่งรายการ ERROR ใหม่ได้เป็นรายการใหม่ (G5 FR-23)",
-          "ok": true,
+          "ok": false,
           "tags": [],
           "tests": [
             {
@@ -2454,28 +2530,56 @@
               "results": [
                 {
                   "workerIndex": 5,
-                  "status": "passed",
-                  "duration": 4421,
-                  "errors": [],
+                  "status": "failed",
+                  "duration": 5130,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at /e2e/src/tests/04-queue.spec.js:120:96",
+                    "matcherResult": {
+                      "message": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                      "pass": false
+                    },
+                    "location": {
+                      "file": "/e2e/src/tests/04-queue.spec.js",
+                      "column": 96,
+                      "line": 120
+                    },
+                    "snippet": "  118 |   expect(new Set(all.map((r) => r.text)).size).toBe(1);\n  119 |   expect(new Set(all.map((r) => r.requestId)).size).toBe(3);\n> 120 |   expect(all.every((r) => r.status === 'ERROR' && r.attempts === 3 && r.original === 'ERROR')).toBeTruthy();\n      |                                                                                                ^\n  121 | });\n  122 |\n  123 | async function fillTo(P) { await L.pause(true); await L.fillNormal(await L.as('staff1'), P); }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/e2e/src/tests/04-queue.spec.js",
+                        "column": 96,
+                        "line": 120
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n  118 |   expect(new Set(all.map((r) => r.text)).size).toBe(1);\n  119 |   expect(new Set(all.map((r) => r.requestId)).size).toBe(3);\n> 120 |   expect(all.every((r) => r.status === 'ERROR' && r.attempts === 3 && r.original === 'ERROR')).toBeTruthy();\n      |                                                                                                ^\n  121 | });\n  122 |\n  123 | async function fillTo(P) { await L.pause(true); await L.fillNormal(await L.as('staff1'), P); }\n    at /e2e/src/tests/04-queue.spec.js:120:96"
+                    }
+                  ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:09.222Z",
+                  "startTime": "2026-12-22T17:38:11.670Z",
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
                       "path": "/out/test-results-results-main/04-queue-TC-G5-4-·-ส่งรายก-952ae-ได้เป็นรายการใหม่-G5-FR-23-/video.webm"
                     }
-                  ]
+                  ],
+                  "errorLocation": {
+                    "file": "/e2e/src/tests/04-queue.spec.js",
+                    "column": 96,
+                    "line": 120
+                  }
                 }
               ],
-              "status": "expected"
+              "status": "unexpected"
             }
           ],
           "id": "fca589a95e94cbebbb86-50fcacc64f51a2cd5545",
           "file": "04-queue.spec.js",
-          "line": 99,
+          "line": 101,
           "column": 1
         },
         {
@@ -2491,14 +2595,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 915,
+                  "duration": 851,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:13.746Z",
+                  "startTime": "2026-12-22T17:38:17.588Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2513,7 +2617,7 @@
           ],
           "id": "fca589a95e94cbebbb86-a95f60e2f52504c05469",
           "file": "04-queue.spec.js",
-          "line": 118,
+          "line": 125,
           "column": 1
         },
         {
@@ -2529,14 +2633,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 1095,
+                  "duration": 1273,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:14.671Z",
+                  "startTime": "2026-12-22T17:38:18.516Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2551,7 +2655,7 @@
           ],
           "id": "fca589a95e94cbebbb86-307384c72dffa06747b8",
           "file": "04-queue.spec.js",
-          "line": 126,
+          "line": 133,
           "column": 1
         },
         {
@@ -2567,14 +2671,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 806,
+                  "duration": 1247,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:15.775Z",
+                  "startTime": "2026-12-22T17:38:19.799Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2589,7 +2693,7 @@
           ],
           "id": "fca589a95e94cbebbb86-38620256a8461b68eaee",
           "file": "04-queue.spec.js",
-          "line": 135,
+          "line": 142,
           "column": 1
         },
         {
@@ -2605,14 +2709,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 1018,
+                  "duration": 1288,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:16.589Z",
+                  "startTime": "2026-12-22T17:38:21.058Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2627,7 +2731,7 @@
           ],
           "id": "fca589a95e94cbebbb86-ba24d7f78f19111dbe4e",
           "file": "04-queue.spec.js",
-          "line": 146,
+          "line": 153,
           "column": 1
         },
         {
@@ -2643,14 +2747,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 2072,
+                  "duration": 2344,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:17.614Z",
+                  "startTime": "2026-12-22T17:38:22.361Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2665,7 +2769,7 @@
           ],
           "id": "fca589a95e94cbebbb86-810ba3243506bed103df",
           "file": "04-queue.spec.js",
-          "line": 156,
+          "line": 163,
           "column": 1
         },
         {
@@ -2681,14 +2785,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 1010,
+                  "duration": 1478,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:19.696Z",
+                  "startTime": "2026-12-22T17:38:24.720Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2703,7 +2807,7 @@
           ],
           "id": "fca589a95e94cbebbb86-3f148030ebffbd8d5fcb",
           "file": "04-queue.spec.js",
-          "line": 167,
+          "line": 174,
           "column": 1
         },
         {
@@ -2719,14 +2823,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 14682,
+                  "duration": 15249,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:20.717Z",
+                  "startTime": "2026-12-22T17:38:26.215Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2741,7 +2845,7 @@
           ],
           "id": "fca589a95e94cbebbb86-cf48d9376b6a3266a56f",
           "file": "04-queue.spec.js",
-          "line": 178,
+          "line": 185,
           "column": 1
         },
         {
@@ -2757,14 +2861,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 19469,
+                  "duration": 21014,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:35.409Z",
+                  "startTime": "2026-12-22T17:38:41.477Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2779,7 +2883,7 @@
           ],
           "id": "fca589a95e94cbebbb86-5791694c57c5dec5a79e",
           "file": "04-queue.spec.js",
-          "line": 191,
+          "line": 198,
           "column": 1
         }
       ]
@@ -2803,14 +2907,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 970,
+                  "duration": 1390,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:54.902Z",
+                  "startTime": "2026-12-22T17:39:02.529Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2841,14 +2945,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 1083,
+                  "duration": 1904,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:55.880Z",
+                  "startTime": "2026-12-22T17:39:03.931Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2879,14 +2983,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 1293,
+                  "duration": 1822,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:56.972Z",
+                  "startTime": "2026-12-22T17:39:05.848Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2917,14 +3021,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 1273,
+                  "duration": 1568,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:58.273Z",
+                  "startTime": "2026-12-22T17:39:07.685Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2955,14 +3059,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 3291,
+                  "duration": 3388,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:43:59.556Z",
+                  "startTime": "2026-12-22T17:39:09.264Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -2993,14 +3097,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 1440,
+                  "duration": 2081,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:44:02.856Z",
+                  "startTime": "2026-12-22T17:39:12.661Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -3031,14 +3135,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 4170,
+                  "duration": 4467,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:44:04.304Z",
+                  "startTime": "2026-12-22T17:39:14.756Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -3069,14 +3173,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 2204,
+                  "duration": 2533,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:44:08.485Z",
+                  "startTime": "2026-12-22T17:39:19.234Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -3107,14 +3211,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 2203,
+                  "duration": 2447,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:44:10.699Z",
+                  "startTime": "2026-12-22T17:39:21.779Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -3145,14 +3249,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 2811,
+                  "duration": 3474,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:44:12.911Z",
+                  "startTime": "2026-12-22T17:39:24.239Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -3183,14 +3287,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 2927,
+                  "duration": 3454,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:44:15.730Z",
+                  "startTime": "2026-12-22T17:39:27.725Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -3221,14 +3325,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 12926,
+                  "duration": 13616,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:44:18.662Z",
+                  "startTime": "2026-12-22T17:39:31.193Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -3259,14 +3363,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 10264,
+                  "duration": 11433,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:44:31.598Z",
+                  "startTime": "2026-12-22T17:39:44.820Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -3297,14 +3401,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 2452,
+                  "duration": 3440,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:44:41.872Z",
+                  "startTime": "2026-12-22T17:39:56.264Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -3335,14 +3439,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 3127,
+                  "duration": 3530,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:44:44.335Z",
+                  "startTime": "2026-12-22T17:39:59.717Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -3373,14 +3477,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 3098,
+                  "duration": 3373,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:44:47.474Z",
+                  "startTime": "2026-12-22T17:40:03.259Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -3419,14 +3523,14 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 5,
+                  "workerIndex": 6,
                   "status": "passed",
-                  "duration": 4072,
+                  "duration": 4873,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-22T09:44:50.596Z",
+                  "startTime": "2026-12-22T17:40:06.669Z",
                   "attachments": [
                     {
                       "name": "video",
@@ -3445,15 +3549,403 @@
           "column": 1
         }
       ]
+    },
+    {
+      "title": "07-plan-review.spec.js",
+      "file": "07-plan-review.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-G6-8 · P=199 + ด่วน 5 แล้วปกติ 1 → รับ (ด่วนไม่นับใน P) · ปกติตัวถัดไป 429 (G6 V11 QA-02)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "status": "passed",
+                  "duration": 2867,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:40:11.577Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-main/07-plan-review-TC-G6-8-·-P-4ddd3-ิตัวถัดไป-429-G6-V11-QA-02-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f972bbcf6eb6ebe2e942-d5ec418936e25ddfa45b",
+          "file": "07-plan-review.spec.js",
+          "line": 7,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-9 · P นับรวมทุกทีม: U1 100 + U2 100 แล้วทั้งสองทีมส่งปกติ 1 → 429 (G6 FR-06 QA-01)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "status": "passed",
+                  "duration": 1439,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:40:14.457Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-main/07-plan-review-TC-G6-9-·-P-99b19-กติ-1-→-429-G6-FR-06-QA-01-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f972bbcf6eb6ebe2e942-176366ab4f4c802ea5c2",
+          "file": "07-plan-review.spec.js",
+          "line": 19,
+          "column": 1
+        },
+        {
+          "title": "TC-G6-10 · ส่งพร้อมกัน 20 คำขอที่ P=190 → รับ 10 ปฏิเสธ 10 P=200 พอดี (G6 FR-06 QA-03)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "status": "passed",
+                  "duration": 2495,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:40:15.909Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-main/07-plan-review-TC-G6-10-·--1c5da--P-200-พอดี-G6-FR-06-QA-03-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f972bbcf6eb6ebe2e942-eb248bab80861eff4fa7",
+          "file": "07-plan-review.spec.js",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "TC-RBAC-5 · ส่งงานโดยปลอม unit/team ในคำขอไม่ได้ · staff2 ส่งใหม่/แก้ผลรายการของ U1 ไม่ได้ (G12 NFR-15 QA-04)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "status": "passed",
+                  "duration": 2052,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:40:18.419Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-main/07-plan-review-TC-RBAC-5-·-50fbb-U1-ไม่ได้-G12-NFR-15-QA-04-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f972bbcf6eb6ebe2e942-290620cd5a0db359f4de",
+          "file": "07-plan-review.spec.js",
+          "line": 42,
+          "column": 1
+        },
+        {
+          "title": "TC-RBAC-6 · เมทริกซ์ endpoint × บทบาท: results/report/csv/telemetry/batches/override (G12 FR-02 FR-17 QA-05)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "status": "passed",
+                  "duration": 3023,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:40:20.486Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-main/07-plan-review-TC-RBAC-6-·-23412-ride-G12-FR-02-FR-17-QA-05-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f972bbcf6eb6ebe2e942-0987414a7062f576e31b",
+          "file": "07-plan-review.spec.js",
+          "line": 59,
+          "column": 1
+        },
+        {
+          "title": "TC-Q-2 · เปิด Dispatcher เมื่อมีคิว 30 ต้องไม่หยิบซ้ำ: seq 1–30 ไม่ซ้ำ · attempts=1 · request_id ไม่ซ้ำ (FR-08 QA-12)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "status": "passed",
+                  "duration": 2720,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:40:23.523Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-main/07-plan-review-TC-Q-2-·-เป-2197a-uest-id-ไม่ซ้ำ-FR-08-QA-12-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f972bbcf6eb6ebe2e942-a688a0b295226fd31db3",
+          "file": "07-plan-review.spec.js",
+          "line": 91,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-7 · ขอบล่าง G2: ยาว 1 ตัวรับ (แล้ว INVALID) · 499 ตัวรับ OK · 0 ตัวปฏิเสธ (G2 R4 QA-15)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "status": "passed",
+                  "duration": 860,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:40:26.259Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-main/07-plan-review-TC-G2-7-·-ข-6163d--·-0-ตัวปฏิเสธ-G2-R4-QA-15-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f972bbcf6eb6ebe2e942-87cad0b99b8325de7e5f",
+          "file": "07-plan-review.spec.js",
+          "line": 103,
+          "column": 1
+        },
+        {
+          "title": "TC-G2-8 · นับเป็น code point: อีโมจิ 500 ตัวรับ · 501 ตัวปฏิเสธทั้งชุด (G2 QA-16)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "status": "passed",
+                  "duration": 1034,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:40:27.133Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-main/07-plan-review-TC-G2-8-·-น-24539--ตัวปฏิเสธทั้งชุด-G2-QA-16-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f972bbcf6eb6ebe2e942-59152e517a7f25b79f32",
+          "file": "07-plan-review.spec.js",
+          "line": 115,
+          "column": 1
+        },
+        {
+          "title": "TC-R4-8 · อีโมจิ 😀ก = 2 code point (UTF-16 = 3) → INVALID · 😀กข = 3 → OK (R4 G2 QA-16)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "status": "passed",
+                  "duration": 4599,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:40:28.187Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-main/07-plan-review-TC-R4-8-·-อ-fc269--·-😀กข-3-→-OK-R4-G2-QA-16-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f972bbcf6eb6ebe2e942-16aca9a2717305146623",
+          "file": "07-plan-review.spec.js",
+          "line": 126,
+          "column": 1
+        },
+        {
+          "title": "TC-G8-6 · เหตุผลแก้ผลนับ code point: อีโมจิ 9 ตัวปฏิเสธ · 10 ตัวรับ (G8 QA-16)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "status": "passed",
+                  "duration": 1300,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-22T17:40:32.803Z",
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/out/test-results-results-main/07-plan-review-TC-G8-6-·-เ-f4f00-ฏิเสธ-·-10-ตัวรับ-G8-QA-16-/video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f972bbcf6eb6ebe2e942-a334ba5163e2c312bf52",
+          "file": "07-plan-review.spec.js",
+          "line": 134,
+          "column": 1
+        }
+      ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-22T09:40:58.650Z",
-    "duration": 236182.649,
-    "expected": 79,
+    "startTime": "2026-12-22T17:35:28.729Z",
+    "duration": 305631.947,
+    "expected": 90,
     "skipped": 0,
-    "unexpected": 5,
+    "unexpected": 6,
     "flaky": 0
   }
 }

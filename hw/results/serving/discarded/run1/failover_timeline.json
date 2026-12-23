@@ -1,0 +1,10 @@
+{
+  "tag": "hw-40b-0f4bd9",
+  "t0_utc": "2026-12-23T06:34:55.130Z",
+  "stop_utc": "2026-12-23T06:35:25.132Z",
+  "restart_utc": null,
+  "stopped_upstreams": [
+    "127.0.0.1:8002"
+  ],
+  "n_users": 32
+}

@@ -1,0 +1,463 @@
+== เปิดระบบ (AI_MODE=mock BUG_MODE=0)
+ Image voc40b-mock-ai-0 Building 
+ Image voc40b-mock-ai-1 Building 
+ Image voc40b-web Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.68kB done
+#1 DONE 0.0s
+
+#2 [web internal] load build definition from Dockerfile
+#2 transferring dockerfile: 298B 0.0s done
+#2 DONE 0.0s
+
+#3 [mock-ai-1 internal] load build definition from Dockerfile
+#3 transferring dockerfile: 139B 0.0s done
+#3 DONE 0.0s
+
+#4 [mock-ai-1 internal] load metadata for docker.io/library/node:22-alpine
+#4 ...
+
+#5 [web internal] load metadata for docker.io/library/node:22-slim
+#5 DONE 1.1s
+
+#6 [web internal] load .dockerignore
+#6 transferring context: 73B 0.0s done
+#6 DONE 0.0s
+
+#7 [web internal] load build context
+#7 DONE 0.0s
+
+#4 [mock-ai-1 internal] load metadata for docker.io/library/node:22-alpine
+#4 DONE 1.2s
+
+#8 [mock-ai-1 internal] load .dockerignore
+#8 transferring context: 2B done
+#8 DONE 0.0s
+
+#9 [mock-ai-0 internal] load build context
+#9 transferring context: 31B done
+#9 DONE 0.0s
+
+#10 [web 1/6] FROM docker.io/library/node:22-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e
+#10 resolve docker.io/library/node:22-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e 0.1s done
+#10 DONE 0.1s
+
+#7 [web internal] load build context
+#7 transferring context: 2.62kB 0.0s done
+#7 DONE 0.0s
+
+#11 [mock-ai-1 1/3] FROM docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
+#11 resolve docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400 0.1s done
+#11 DONE 0.1s
+
+#12 [mock-ai-0 2/3] WORKDIR /app
+#12 CACHED
+
+#13 [web 4/6] RUN npm install --no-audit --no-fund
+#13 CACHED
+
+#14 [web 5/6] COPY . .
+#14 CACHED
+
+#15 [web 2/6] WORKDIR /app
+#15 CACHED
+
+#16 [web 3/6] COPY package.json ./
+#16 CACHED
+
+#17 [web 6/6] RUN npx next build
+#17 CACHED
+
+#18 [mock-ai-0 3/3] COPY server.js .
+#18 CACHED
+
+#19 [mock-ai-1] exporting to image
+#19 exporting layers done
+#19 exporting manifest sha256:07a8724c29c67af6454946566369089ca16bc77330f9a52691f8a4d55c4b901a done
+#19 exporting config sha256:614274f213b784d1866af1c241709e13f078b26a2aa9144028bc2e6b1b32033b done
+#19 exporting attestation manifest sha256:ba9eb7f3989a1bfeb1c9cd6c5eab8472ec8b61dc0f3fdcab9c51382f5318c6ac
+#19 exporting attestation manifest sha256:ba9eb7f3989a1bfeb1c9cd6c5eab8472ec8b61dc0f3fdcab9c51382f5318c6ac 0.1s done
+#19 exporting manifest list sha256:74b29d9b07afa74202dbb58d72ed51a8c444d3be789a3bcda5d318f92fddd747
+#19 exporting manifest list sha256:74b29d9b07afa74202dbb58d72ed51a8c444d3be789a3bcda5d318f92fddd747 0.0s done
+#19 naming to docker.io/library/voc40b-mock-ai-1:latest 0.0s done
+#19 unpacking to docker.io/library/voc40b-mock-ai-1:latest 0.0s done
+#19 DONE 0.3s
+
+#20 [mock-ai-0] exporting to image
+#20 exporting layers done
+#20 exporting manifest sha256:eaee24eb97e03d9de6568170158c963d5dd50e1699279a3f9de6904a3c1036a9 done
+#20 exporting config sha256:fae834cfa7877471a523eadfd8d50c949469dc7b7c95889b8daabd813e8aef4c 0.0s done
+#20 exporting attestation manifest sha256:faf18ca808b6511e92b393b157fd8e411025d2fb444beb276ccd3cbdf2444212 0.1s done
+#20 exporting manifest list sha256:5e6eed058c9da9ebadcadfc07a5e23697fc01abc1c1685b2393204fc559763de 0.1s done
+#20 naming to docker.io/library/voc40b-mock-ai-0:latest 0.0s done
+#20 unpacking to docker.io/library/voc40b-mock-ai-0:latest 0.0s done
+#20 DONE 0.3s
+
+#21 [web] exporting to image
+#21 exporting layers done
+#21 exporting manifest sha256:c1579970a06233760f48491ec86de4f08a5bbdf9eb738575979f9a1ab8d8858f done
+#21 exporting config sha256:eba7df2853badbcee77656eb4b9fcaa624d78868184cde7ab80089aebee49923 0.0s done
+#21 exporting attestation manifest sha256:b2aaf08b7103fdfc9b8fcd9871c7b891574f980afe738ce70b5c9d6af4f6240f 0.1s done
+#21 exporting manifest list sha256:1217aec279e99ba2861aa144b76ccf16b5df36acb9a6c2808aeb6b1c6b5f86ec 0.0s done
+#21 naming to docker.io/library/voc40b-web:latest done
+#21 unpacking to docker.io/library/voc40b-web:latest 0.0s done
+#21 DONE 0.4s
+
+#22 [mock-ai-1] resolving provenance for metadata file
+#22 ...
+
+#23 [mock-ai-0] resolving provenance for metadata file
+#23 DONE 0.1s
+
+#22 [mock-ai-1] resolving provenance for metadata file
+#22 DONE 0.1s
+
+#24 [web] resolving provenance for metadata file
+#24 DONE 0.0s
+ Image voc40b-mock-ai-0 Built 
+ Image voc40b-mock-ai-1 Built 
+ Image voc40b-web Built 
+ Network voc40b_default Creating 
+ Network voc40b_default Created 
+ Container voc40b-mock-ai-1-1 Creating 
+ Container voc40b-mock-ai-0-1 Creating 
+ Container voc40b-db-1 Creating 
+ Container voc40b-mock-ai-0-1 Created 
+ Container voc40b-mock-ai-1-1 Created 
+ Container voc40b-nginx-1 Creating 
+ Container voc40b-db-1 Created 
+ Container voc40b-nginx-1 Created 
+ Container voc40b-web-1 Creating 
+ Container voc40b-web-1 Created 
+ Container voc40b-mock-ai-1-1 Starting 
+ Container voc40b-db-1 Starting 
+ Container voc40b-mock-ai-0-1 Starting 
+ Container voc40b-mock-ai-1-1 Started 
+ Container voc40b-mock-ai-0-1 Started 
+ Container voc40b-nginx-1 Starting 
+ Container voc40b-db-1 Started 
+ Container voc40b-nginx-1 Started 
+ Container voc40b-db-1 Waiting 
+ Container voc40b-db-1 Healthy 
+ Container voc40b-web-1 Starting 
+ Container voc40b-web-1 Started 
+{"status":"ok"}
+== สร้าง image e2e
+ Image voc40b-e2e Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 581B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 409B 0.0s done
+#2 DONE 0.1s
+
+#3 [internal] load metadata for mcr.microsoft.com/playwright:v1.49.1-jammy
+#3 DONE 0.5s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 56B 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 DONE 0.0s
+
+#6 [1/5] FROM mcr.microsoft.com/playwright:v1.49.1-jammy@sha256:019b822658965bf5f6d509472802797554360f2940e677b2afb0f17748d0d0e3
+#6 resolve mcr.microsoft.com/playwright:v1.49.1-jammy@sha256:019b822658965bf5f6d509472802797554360f2940e677b2afb0f17748d0d0e3 0.1s done
+#6 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context: 34B 0.0s done
+#5 DONE 0.0s
+
+#7 [3/5] WORKDIR /e2e
+#7 CACHED
+
+#8 [4/5] COPY package.json ./
+#8 CACHED
+
+#9 [2/5] RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg && rm -rf /var/lib/apt/lists/*
+#9 CACHED
+
+#10 [5/5] RUN npm install --no-audit --no-fund
+#10 CACHED
+
+#11 exporting to image
+#11 exporting layers 0.0s done
+#11 exporting manifest sha256:56fceb6953f62264c32d47cbf053607df613484a9b8d809ee3a37c8b405f2b6d done
+#11 exporting config sha256:8fc0faf17bbb2e3bd1f8f155a0032a904ac413fd6129ebf16724b4a9019e8684
+#11 exporting config sha256:8fc0faf17bbb2e3bd1f8f155a0032a904ac413fd6129ebf16724b4a9019e8684 done
+#11 exporting attestation manifest sha256:144904a2833557665666189ff2e34129faddf8693fe01d6cc0a8d923ae58b207 0.1s done
+#11 exporting manifest list sha256:6bbcb5d6103d6f42c71191cb059570449f6fe872fa512bc49792c394138701a7
+#11 exporting manifest list sha256:6bbcb5d6103d6f42c71191cb059570449f6fe872fa512bc49792c394138701a7 0.0s done
+#11 naming to docker.io/library/voc40b-e2e:latest done
+#11 unpacking to docker.io/library/voc40b-e2e:latest 0.0s done
+#11 DONE 0.5s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+ Image voc40b-e2e Built 
+== รันชุดหลัก
+ Container voc40b-e2e-run-d902e01d21b5 Creating 
+ Container voc40b-e2e-run-d902e01d21b5 Created 
+
+Running 96 tests using 1 worker
+
+  ✓  1 01-auth-rbac.spec.js:4:1 › TC-AUTH-1 · เข้าสู่ระบบ 4 บัญชีผ่าน UI ได้หน้าแรกตามบทบาท (V1) (6.0s)
+  ✓  2 01-auth-rbac.spec.js:14:1 › TC-AUTH-2 · รหัสผ่านผิดเข้าไม่ได้ แสดง login-error (FR-01) (1.4s)
+  ✓  3 01-auth-rbac.spec.js:24:1 › TC-RBAC-1 · staff2 ไม่เห็นรายการของ U1 ทั้ง UI และ API (G12 NFR-15 V14) (2.4s)
+  ✓  4 01-auth-rbac.spec.js:45:1 › TC-RBAC-2 · admin1 เข้า /submit /results /report ไม่ได้ ส่งงาน/แก้ผลไม่ได้ (G12 V14) (1.6s)
+  ✓  5 01-auth-rbac.spec.js:65:1 › TC-RBAC-3 · staff1 เข้า /telemetry /report ไม่ได้ · reviewer เข้า /submit /telemetry ไม่ได้ (G12 V14) (3.1s)
+  ✓  6 01-auth-rbac.spec.js:86:1 › TC-RBAC-4 · reviewer เห็น U1+U2 และมี override-open · staff ไม่มี (G12 FR-15) (2.0s)
+  ✓  7 01-auth-rbac.spec.js:98:1 › TC-UI-1 · /submit มี submit-text/urgent/send ไม่มีช่องไฟล์ · ทุกหน้ามี build-stamp (FR-03 FR-19) (2.5s)
+  ✓  8 01-auth-rbac.spec.js:119:1 › TC-API-1 · /api/health 200 {"status":"ok"} · test API ต้องมี X-Test-Key (FR-20 FR-21) (2.2s)
+  ✓  9 01-auth-rbac.spec.js:129:1 › TC-API-2 · reset ล้างรายการ+รายงาน คงบัญชี ตั้ง seq กลับ 0 และเปิด Dispatcher (FR-20) (3.3s)
+  ✓  10 02-rules.spec.js:19:3 › TC-R1-1 · "[[neg:79]] ส่งช้า" → WARN (2.5s)
+  ✓  11 02-rules.spec.js:19:3 › TC-R1-2 · "[[neg:80]] ส่งช้า" → ALERT (2.9s)
+  ✓  12 02-rules.spec.js:19:3 › TC-R1-3 · "[[neg:81]] ส่งช้า" → ALERT (2.6s)
+  ✓  13 02-rules.spec.js:19:3 › TC-R1-4 · "[[neg:0]] ส่งช้า" → WARN (2.7s)
+  ✓  14 02-rules.spec.js:19:3 › TC-R1-5 · "[[neg:100]] ส่งช้า" → ALERT (2.7s)
+  ✓  15 02-rules.spec.js:19:3 › TC-R2-1 · "[[q:10]] มีสีดำไหม" → WARN (2.7s)
+  ✓  16 02-rules.spec.js:19:3 › TC-R2-2 · "[[q:99]] มีสีดำไหม" → WARN (2.7s)
+  ✓  17 02-rules.spec.js:19:3 › TC-R2-3 · "[[q:80]] ส่งต่างจังหวัดได้ไหม" → WARN (2.7s)
+  ✓  18 02-rules.spec.js:19:3 › TC-R2-4 · "[[q:0]] คำถาม" → WARN (2.7s)
+  ✓  19 02-rules.spec.js:19:3 › TC-R2-5 · "[[q:100]] คำถาม" → WARN (2.7s)
+  ✓  20 02-rules.spec.js:19:3 › TC-R3-1 · "[[pos:49]] ใช้ได้" → WARN (2.6s)
+  ✓  21 02-rules.spec.js:19:3 › TC-R3-2 · "[[pos:50]] ใช้ได้" → OK (2.7s)
+  ✓  22 02-rules.spec.js:19:3 › TC-R3-3 · "[[pos:51]] ใช้ได้" → OK (2.6s)
+  ✓  23 02-rules.spec.js:19:3 › TC-R3-4 · "[[neu:49]] ใช้ได้" → WARN (2.8s)
+  ✓  24 02-rules.spec.js:19:3 › TC-R3-5 · "[[neu:50]] ใช้ได้" → OK (2.7s)
+  ✓  25 02-rules.spec.js:19:3 › TC-R3-6 · "[[neu:51]] ใช้ได้" → OK (2.6s)
+  ✓  26 02-rules.spec.js:19:3 › TC-R4-1 · "ดี" → INVALID (2.5s)
+  ✓  27 02-rules.spec.js:19:3 › TC-R4-2 · "ดีๆ" → OK (2.6s)
+  ✓  28 02-rules.spec.js:19:3 › TC-R4-3 · "ดีนะ" → OK (2.7s)
+  ✓  29 02-rules.spec.js:19:3 › TC-R4-4 · "[[xx:90]] ส่งช้า" → INVALID (2.6s)
+  ✓  30 02-rules.spec.js:19:3 › TC-R4-5 · "55" → INVALID (2.5s)
+  ✓  31 02-rules.spec.js:19:3 › TC-R4-6 · "[[q:90]] ?!" → INVALID (2.7s)
+  ✓  32 02-rules.spec.js:19:3 › TC-PRI-1 · "[[neg:95]] แย" → INVALID (2.6s)
+  ✓  33 02-rules.spec.js:19:3 › TC-PRI-2 · "[[neg:70]] แย" → INVALID (2.7s)
+  ✓  34 02-rules.spec.js:19:3 › TC-PRI-3 · "[[q:50]] ใช่" → WARN (2.6s)
+  ✓  35 02-rules.spec.js:19:3 › TC-MOCK-1 · "สินค้าถึงแล้ว" → OK (2.7s)
+  ✓  36 02-rules.spec.js:19:3 › TC-MOCK-2 · "[[pos:85]]  สองช่องว่าง" → OK (2.8s)
+  ✓  37 02-rules.spec.js:33:1 › TC-R4-7 · "ดีๆ" ประกอบด้วย ด+ี+ๆ นับเป็น 3 code point ไม่ใช่ grapheme → OK (G2 note · D-THAI-1) (2.8s)
+  ✓  38 02-rules.spec.js:41:1 › TC-CONF-1 · conf_pct = ⌊exp(logprob)×100⌋ ตรงกับค่าที่ mock ตั้ง 30 ค่า ไม่คลาดเพราะทศนิยม (FR-10) (2.8s)
+  ✓  39 02-rules.spec.js:53:1 › TC-MOCK-3 · ส่วนนำที่ไม่ตรงรูปแบบถือเป็นข้อความธรรมดา neu 90 → OK (FR-22 DESIGN §11) (2.8s)
+  ✓  40 03-batch.spec.js:9:1 › TC-G1-1 · ข้อความว่าง (0 รายการ) ปฏิเสธ แสดง submit-error (G1 FR-05) (992ms)
+  ✓  41 03-batch.spec.js:19:1 › TC-G1-2 · 1 รายการรับ (G1 FR-07) (2.7s)
+  ✓  42 03-batch.spec.js:28:1 › TC-G1-3 · 30 รายการรับ และได้สถานะสุดท้ายครบภายใน 60 วินาที (G1 NFR-10 V7) (4.4s)
+  ✓  43 03-batch.spec.js:45:1 › TC-G1-4 · 31 รายการปฏิเสธทั้งชุด ไม่มี result-row เพิ่ม (G1 FR-05 V7) (2.7s)
+  ✓  44 03-batch.spec.js:56:1 › TC-G2-1 · 500 ตัวอักษรรับ ได้ OK · 501 ปฏิเสธทั้งชุด (G2 V7) (2.9s)
+  ✓  45 03-batch.spec.js:70:1 › TC-G2-2 · ส่วนนำ [[neg:90]] ไม่นับใน 500: +500 รับ ได้ ALERT · +501 ปฏิเสธ (FR-24 G2) (2.9s)
+  ✓  46 03-batch.spec.js:82:1 › TC-G2-3 · บรรทัดว่างตรงกลาง และบรรทัดช่องว่างล้วน → ปฏิเสธทั้งชุด 0 รายการเข้า (G2 FR-04) (1.1s)
+  ✓  47 03-batch.spec.js:93:1 › TC-G2-4 · \n ท้ายสุด 1 ตัวถูกตัด รับ 5 รายการ · ช่องว่างหัวท้ายถูกตัด L นับหลัง trim (FR-04 D-G2-7/8/9) (1.6s)
+  ✓  48 03-batch.spec.js:109:1 › TC-G2-5 · \n\n ท้ายสุด 2 ตัว (เหลือบรรทัดว่าง) ปฏิเสธ ตามการตีความ §8.5 (FR-04) (855ms)
+  ✓  49 03-batch.spec.js:116:1 › TC-G2-6 · ส่งไฟล์แบบ multipart ที่ /api/batches ถูกปฏิเสธ (FR-03 D-G2-10) (2.0s)
+  ✓  50 03-batch.spec.js:124:1 › TC-G3-1 · ชุดด่วน 4 และ 5 รับ data-urgent=true · ปกติ 6 รับ data-urgent=false (G3 V8) (3.2s)
+  ✓  51 03-batch.spec.js:139:1 › TC-G3-2 · ชุดด่วน 6 ปฏิเสธทั้งชุด ไม่บันทึกรายการใด (G3 FR-05 V8) (3.0s)
+  ✓  52 04-queue.spec.js:17:1 › TC-Q-1 · Dispatcher หยุด: รายการรอคิว (ยังไม่มี seq attempts=0) → เปิดแล้วจบครบ (FR-07 FR-08) (4.4s)
+  ✓  53 04-queue.spec.js:34:1 › TC-G4-1 · ปกติ 10 + ด่วน 5 + ด่วน 5: ด่วนไม่ติดกันเกิน 4 ขณะมีปกติรอ และด่วนทุกตัวก่อนปกติตัวที่ 3 (G4 V9) (2.6s)
+  ✓  54 04-queue.spec.js:47:1 › TC-G4-2 · ด่วนติดกัน 3 แล้วมีปกติรอ → ตัวถัดไปเป็นด่วนได้ (G4) (2.7s)
+  ✓  55 04-queue.spec.js:52:1 › TC-G4-3 · ด่วนติดกัน 4 แล้วมีปกติรอ → ตัวถัดไปต้องเป็นปกติ (G4) (2.7s)
+  ✓  56 04-queue.spec.js:57:1 › TC-G4-4 · ไม่มีปกติรอ → ด่วน 5 หยิบต่อเนื่อง seq 1-5 (G4) (2.6s)
+  ✓  57 04-queue.spec.js:63:1 › TC-G4-5 · กลุ่มเดียวกันเรียงตามเวลารับ (FIFO) ทั้งปกติและด่วน (G4) (2.7s)
+  ✓  58 04-queue.spec.js:70:1 › TC-G5-1 · fail2: ล้มเหลว 2 ครั้งแล้วสำเร็จครั้งที่ 3 → ผลปกติ attempts=3 (G5 V10 FR-12) (2.6s)
+  ✓  59 04-queue.spec.js:77:1 › TC-G5-2 · poison: ล้มเหลวครบ 3 → ERROR attempts=3 ไม่มีคำตอบ (G5 FR-11 V10) (7.0s)
+  ✓  60 04-queue.spec.js:89:1 › TC-G5-3 · ชุดผสม fail2 + poison + ปกติ 5: รายการอื่นได้ผลครบ attempts=1 (G5 V10 D-G5-3) (2.7s)
+  ✓  61 04-queue.spec.js:101:1 › TC-G5-4 · ส่งรายการ ERROR ใหม่ได้เป็นรายการใหม่ (G5 FR-23) (4.7s)
+  ✓  62 04-queue.spec.js:125:1 › TC-G6-1 · P=180 ส่ง 19 (P+n=199) รับ (G6 V11) (1.3s)
+  ✓  63 04-queue.spec.js:133:1 › TC-G6-2 · P=170 ส่ง 30 (P+n=200) รับ · telemetry-pending = 200 (G6 FR-18) (1.8s)
+  ✓  64 04-queue.spec.js:142:1 › TC-G6-3 · P=200 ส่ง 1 (201) → 429 Retry-After 60 · submit-error · ไม่บันทึก (G6 V11 FR-06) (1.2s)
+  ✓  65 04-queue.spec.js:153:1 › TC-G6-4 · P=180 ส่ง 30 (210) → 429 Retry-After 120 ไม่บันทึกอะไร (G6) (1.2s)
+  ✓  66 04-queue.spec.js:163:1 › TC-G6-5 · สูตร Retry-After: P+n=208 → 60 · 209 → 120 · 217 → 180 (G6) (2.5s)
+  ✓  67 04-queue.spec.js:174:1 › TC-G6-6 · P=200 ชุดด่วน 5 ยังรับ · ปกติ 1 ยัง 429 แม้มีด่วนค้าง (G6 V11) (1.3s)
+  ✓  68 04-queue.spec.js:185:1 › TC-G6-7 · หลังคิวระบาย (เปิด Dispatcher) ส่งปกติได้อีก (G6 FR-06) (15.3s)
+  ✓  69 04-queue.spec.js:198:1 › TC-RES-1 · /results หน้าเดียวไม่แบ่งหน้า แสดง ≥ 300 แถว ใหม่อยู่บน (FR-14) (21.0s)
+  ✓  70 05-review-report.spec.js:38:1 › TC-G8-1 · เหตุผล 9 ตัวปฏิเสธ แสดง override-error สถานะเดิมคงอยู่ (G8 V12) (1.5s)
+  ✓  71 05-review-report.spec.js:49:1 › TC-G8-2 · เหตุผล 10 ตัวรับ data-original-status = ค่าเดิม status ใหม่ (G8 V12 FR-15) (1.4s)
+  ✓  72 05-review-report.spec.js:60:1 › TC-G8-3 · เหตุผล 11 ตัวรับ · แก้ซ้ำ original_status ยังเป็นค่าแรกจากโมเดล (G8 V12) (1.9s)
+  ✓  73 05-review-report.spec.js:72:1 › TC-G8-4 · เหตุผลช่องว่างหัวท้าย (8+ช่องว่าง) และ "ประชดค่ะ" 8 code point ปฏิเสธ · ไทย 24 รับ (G8 D-G8-4/5/6) (1.6s)
+  ✓  74 05-review-report.spec.js:88:1 › TC-G8-5 · staff/admin แก้ผลไม่ได้ (403) · ไม่แก้รายการ ERROR/สถานะที่ไม่มี (G8 G12 V12) (3.7s)
+  ✓  75 05-review-report.spec.js:104:1 › TC-G9-1 · OK 3 WARN 1 ALERT 1 → 60.0 ไม่แดง (G9 G10 เท่ากับเส้น V13) (2.0s)
+  ✓  76 05-review-report.spec.js:111:1 › TC-G9-2 · OK 29 ALERT 21 → 58.0 แดง (G10 ต่ำกว่าเส้น) (4.4s)
+  ✓  77 05-review-report.spec.js:119:1 › TC-G9-3 · INVALID 4 + ERROR 2 เท่านั้น → NA ไม่แดง total=6 (G9 หาร 0) (2.4s)
+  ✓  78 05-review-report.spec.js:126:1 › TC-G9-4 · OK 2 + INVALID 4 + ERROR 2 → 100.0 (ไม่นับ INVALID/ERROR) (G9 V13) (2.4s)
+  ✘  79 05-review-report.spec.js:133:1 › TC-G9-5 · ก่อนแก้ 30.0 แดง → reviewer แก้ ALERT 3 รายการเป็น OK ผ่าน UI → 60.0 ไม่แดง (G9 G10 V13) (3.7s)
+  ✓  80 05-review-report.spec.js:148:1 › TC-G9-6 · ปัดครึ่งขึ้น: 1/3 → 33.3 แดง · 1/16 = 6.25 → 6.3 แดง (G9) (3.8s)
+  ✓  81 05-review-report.spec.js:156:1 › TC-G10-1 · ใต้เส้น: OK 118 ALERT 79 = 59.898 → 59.9 แดง (G10 ต่ำกว่า 0.1) (13.9s)
+  ✓  82 05-review-report.spec.js:162:1 › TC-G10-2 · เหนือเส้น: OK 95 ALERT 63 = 60.127 → 60.1 ไม่แดง (G10 สูงกว่า 0.1) (11.8s)
+  ✓  83 05-review-report.spec.js:168:1 › TC-G9-7 · วันของรายงาน: report-date เริ่มวันนี้ Asia/Bangkok · วันอื่นไม่มีข้อมูล NA · มีแถว U1 U2 เสมอ (FR-16 G9) (3.6s)
+  ✓  84 05-review-report.spec.js:181:1 › TC-G11-1 · ปุ่ม report-export-csv: หัวคอลัมน์ครบตามลำดับ ตัวเลขตรง report-row (G11 FR-17 V13) (3.4s)
+  ✓  85 05-review-report.spec.js:196:1 › TC-TEL-1 · /telemetry: pending นับเฉพาะปกติ (ไม่นับด่วน) และไม่แสดงเนื้อหาข้อความลูกค้า (FR-18 NFR-07 V14) (3.5s)
+  ✓  86 06-failover.spec.js:6:1 › TC-FO-1 · ส่ง 30 รายการ → upstream-row 2 แถว count>0 ทั้งคู่ · nginx_access.log มี 2 upstream · request_id ตรงล็อก (V15 NFR-11 FR-09) (5.2s)
+  ✓  87 07-plan-review.spec.js:7:1 › TC-G6-8 · P=199 + ด่วน 5 แล้วปกติ 1 → รับ (ด่วนไม่นับใน P) · ปกติตัวถัดไป 429 (G6 V11 QA-02) (2.9s)
+  ✓  88 07-plan-review.spec.js:19:1 › TC-G6-9 · P นับรวมทุกทีม: U1 100 + U2 100 แล้วทั้งสองทีมส่งปกติ 1 → 429 (G6 FR-06 QA-01) (1.3s)
+  ✓  89 07-plan-review.spec.js:31:1 › TC-G6-10 · ส่งพร้อมกัน 20 คำขอที่ P=190 → รับ 10 ปฏิเสธ 10 P=200 พอดี (G6 FR-06 QA-03) (2.6s)
+  ✓  90 07-plan-review.spec.js:42:1 › TC-RBAC-5 · ส่งงานโดยปลอม unit/team ในคำขอไม่ได้ · staff2 ส่งใหม่/แก้ผลรายการของ U1 ไม่ได้ (G12 NFR-15 QA-04) (1.8s)
+  ✓  91 07-plan-review.spec.js:59:1 › TC-RBAC-6 · เมทริกซ์ endpoint × บทบาท: results/report/csv/telemetry/batches/override (G12 FR-02 FR-17 QA-05) (3.1s)
+  ✓  92 07-plan-review.spec.js:91:1 › TC-Q-2 · เปิด Dispatcher เมื่อมีคิว 30 ต้องไม่หยิบซ้ำ: seq 1–30 ไม่ซ้ำ · attempts=1 · request_id ไม่ซ้ำ (FR-08 QA-12) (2.6s)
+  ✓  93 07-plan-review.spec.js:103:1 › TC-G2-7 · ขอบล่าง G2: ยาว 1 ตัวรับ (แล้ว INVALID) · 499 ตัวรับ OK · 0 ตัวปฏิเสธ (G2 R4 QA-15) (901ms)
+  ✓  94 07-plan-review.spec.js:115:1 › TC-G2-8 · นับเป็น code point: อีโมจิ 500 ตัวรับ · 501 ตัวปฏิเสธทั้งชุด (G2 QA-16) (860ms)
+  ✓  95 07-plan-review.spec.js:126:1 › TC-R4-8 · อีโมจิ 😀ก = 2 code point (UTF-16 = 3) → INVALID · 😀กข = 3 → OK (R4 G2 QA-16) (4.7s)
+  ✓  96 07-plan-review.spec.js:134:1 › TC-G8-6 · เหตุผลแก้ผลนับ code point: อีโมจิ 9 ตัวปฏิเสธ · 10 ตัวรับ (G8 QA-16) (1.3s)
+
+
+  1) 05-review-report.spec.js:133:1 › TC-G9-5 · ก่อนแก้ 30.0 แดง → reviewer แก้ ALERT 3 รายการเป็น OK ผ่าน UI → 60.0 ไม่แดง (G9 G10 V13) 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoMatchObject[2m([22m[32mexpected[39m[2m)[22m
+
+    [32m- Expected  - 4[39m
+    [31m+ Received  + 4[39m
+
+    [2m  Object {[22m
+    [32m-   "alert": "none",[39m
+    [32m-   "nAlert": "4",[39m
+    [32m-   "nOk": "6",[39m
+    [32m-   "okRate": "60.0",[39m
+    [31m+   "alert": "red",[39m
+    [31m+   "nAlert": "5",[39m
+    [31m+   "nOk": "5",[39m
+    [31m+   "okRate": "50.0",[39m
+    [2m  }[22m
+
+      143 |     await expect(page.getByTestId('override-submit')).toHaveCount(0);
+      144 |   }
+    > 145 |   expect(await reportOf(page, 'U1')).toMatchObject({ okRate: '60.0', alert: 'none', nOk: '6', nAlert: '4' });
+          |                                      ^
+      146 | });
+      147 |
+      148 | test('TC-G9-6 · ปัดครึ่งขึ้น: 1/3 → 33.3 แดง · 1/16 = 6.25 → 6.3 แดง (G9)', async ({ page }) => {
+        at /e2e/src/tests/05-review-report.spec.js:145:38
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../../out/test-results-results-main/05-review-report-TC-G9-5-·-f6130-I-→-60-0-ไม่แดง-G9-G10-V13-/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Slow test file: 04-queue.spec.js (1.3m)
+  Slow test file: 02-rules.spec.js (1.3m)
+  Slow test file: 03-batch.spec.js (28.3s)
+  Slow test file: 01-auth-rbac.spec.js (24.5s)
+  Slow test file: 07-plan-review.spec.js (22.1s)
+  Consider splitting slow test files to speed up parallel execution
+  1 failed
+    05-review-report.spec.js:133:1 › TC-G9-5 · ก่อนแก้ 30.0 แดง → reviewer แก้ ALERT 3 รายการเป็น OK ผ่าน UI → 60.0 ไม่แดง (G9 G10 V13) 
+  95 passed (5.2m)
+
+== failover: หยุด mock-ai-1 รอ 10 วินาที
+ Container voc40b-mock-ai-1-1 Stopping 
+ Container voc40b-mock-ai-1-1 Stopped 
+ Container voc40b-e2e-run-58ff8f951741 Creating 
+ Container voc40b-e2e-run-58ff8f951741 Created 
+
+Running 1 test using 1 worker
+
+  ✓  1 06-failover.spec.js:32:1 › TC-FO-2 · หยุด mock-ai-1 รอ 10 วินาที ส่ง 20 → ไม่มี ERROR ครบ 20 · upstream ที่หยุด down (V16) (3.2s)
+
+  1 passed (5.7s)
+ Container voc40b-mock-ai-1-1 Starting 
+ Container voc40b-mock-ai-1-1 Started 
+== GIF
+ Container voc40b-e2e-run-ca5eb8bd2fa6 Creating 
+ Container voc40b-e2e-run-ca5eb8bd2fa6 Created 
+TC-AUTH-1.gif 303 KB
+TC-AUTH-2.gif 114 KB
+TC-RBAC-1.gif 140 KB
+TC-RBAC-2.gif 87 KB
+TC-RBAC-3.gif 167 KB
+TC-RBAC-4.gif 119 KB
+TC-UI-1.gif 285 KB
+TC-API-1.gif 169 KB
+TC-API-2.gif 44 KB
+TC-R1-1.gif 174 KB
+TC-R1-2.gif 172 KB
+TC-R1-3.gif 184 KB
+TC-R1-4.gif 169 KB
+TC-R1-5.gif 185 KB
+TC-R2-1.gif 186 KB
+TC-R2-2.gif 170 KB
+TC-R2-3.gif 177 KB
+TC-R2-4.gif 203 KB
+TC-R2-5.gif 189 KB
+TC-R3-1.gif 164 KB
+TC-R3-2.gif 161 KB
+TC-R3-3.gif 166 KB
+TC-R3-4.gif 176 KB
+TC-R3-5.gif 163 KB
+TC-R3-6.gif 157 KB
+TC-R4-1.gif 155 KB
+TC-R4-2.gif 162 KB
+TC-R4-3.gif 172 KB
+TC-R4-4.gif 165 KB
+TC-R4-5.gif 210 KB
+TC-R4-6.gif 168 KB
+TC-PRI-1.gif 186 KB
+TC-PRI-2.gif 160 KB
+TC-PRI-3.gif 174 KB
+TC-MOCK-1.gif 157 KB
+TC-MOCK-2.gif 163 KB
+TC-R4-7.gif 170 KB
+TC-CONF-1.gif 221 KB
+TC-MOCK-3.gif 166 KB
+TC-G1-1.gif 116 KB
+TC-G1-2.gif 155 KB
+TC-G1-3.gif 388 KB
+TC-G1-4.gif 157 KB
+TC-G2-1.gif 309 KB
+TC-G2-2.gif 325 KB
+TC-G2-3.gif 132 KB
+TC-G2-4.gif 176 KB
+TC-G2-5.gif 92 KB
+TC-G2-6.gif 81 KB
+TC-G3-1.gif 302 KB
+TC-G3-2.gif 138 KB
+TC-Q-1.gif 240 KB
+TC-G4-1.gif 225 KB
+TC-G4-2.gif 254 KB
+TC-G4-3.gif 229 KB
+TC-G4-4.gif 216 KB
+TC-G4-5.gif 261 KB
+TC-G5-1.gif 183 KB
+TC-G5-2.gif 286 KB
+TC-G5-3.gif 217 KB
+TC-G5-4.gif 354 KB
+TC-G6-1.gif 89 KB
+TC-G6-2.gif 138 KB
+TC-G6-3.gif 56 KB
+TC-G6-4.gif 69 KB
+TC-G6-5.gif 36 KB
+TC-G6-6.gif 72 KB
+TC-G6-7.gif 81 KB
+TC-RES-1.gif 131 KB
+TC-G8-1.gif 135 KB
+TC-G8-2.gif 129 KB
+TC-G8-3.gif 219 KB
+TC-G8-4.gif 178 KB
+TC-G8-5.gif 97 KB
+TC-G9-1.gif 74 KB
+TC-G9-2.gif 99 KB
+TC-G9-3.gif 101 KB
+TC-G9-4.gif 84 KB
+TC-G9-5.gif 665 KB
+TC-G9-6.gif 112 KB
+TC-G10-1.gif 111 KB
+TC-G10-2.gif 99 KB
+TC-G9-7.gif 244 KB
+TC-G11-1.gif 123 KB
+TC-TEL-1.gif 187 KB
+TC-FO-1.gif 421 KB
+TC-G6-8.gif 73 KB
+TC-G6-9.gif 47 KB
+TC-G6-10.gif 40 KB
+TC-RBAC-5.gif 76 KB
+TC-RBAC-6.gif 155 KB
+TC-Q-2.gif 286 KB
+TC-G2-7.gif 119 KB
+TC-G2-8.gif 86 KB
+TC-R4-8.gif 247 KB
+TC-G8-6.gif 76 KB
+TC-FO-2.gif 381 KB
+GIF 97 ไฟล์ รวม 16.43 MB
+ Container voc40b-e2e-run-4fb0e1b316db Creating 
+ Container voc40b-e2e-run-4fb0e1b316db Created 
+report: 97 TC pass=96 fail=1 skip=0 -> /hw-test/TEST-REPORT.md
+== ผล: main=1 failover=0 (0 = ผ่านทั้งหมด)
+FINISHED

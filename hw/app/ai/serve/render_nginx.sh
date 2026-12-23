@@ -21,6 +21,7 @@ echo "wrote $OUT/nginx.conf nginx_c1.conf nginx_c2.conf (upstream ${UP1} ${UP2} 
 if [ -n "${WRITE_KEYFILE:-}" ]; then
   : "${AI_API_KEY:?ต้องตั้ง env AI_API_KEY ก่อน}"
   umask 077
-  printf 'map $http_authorization $hw_key_ok { default 0; "Bearer %s" 1; }\n' "$AI_API_KEY" > "$WRITE_KEYFILE"
+  # bucket 128: a 48-hex key + "Bearer " overflows the default map hash bucket (nginx: could not build map_hash)
+  printf 'map_hash_bucket_size 128;\nmap $http_authorization $hw_key_ok { default 0; "Bearer %s" 1; }\n' "$AI_API_KEY" > "$WRITE_KEYFILE"
   echo "wrote key include $WRITE_KEYFILE (ไม่ commit ไฟล์นี้)"
 fi

@@ -1,0 +1,245 @@
+[2026-12-23T06:02:27Z] phase=load
+kill -9 process group 17712 (launcher pid 17712)
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/17712/environ: No such process
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/19026/environ: No such file or directory
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/19027/environ: No such process
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20258/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20259/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20261/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20262/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20263/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20264/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20265/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20266/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20267/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20268/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20269/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20270/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20271/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20272/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20273/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20274/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20275/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20276/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20277/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20278/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20279/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20280/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20281/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20282/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20283/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20284/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20285/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20286/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20287/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20288/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20289/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20290/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20291/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20292/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20293/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20294/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20295/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20296/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20297/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20298/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20299/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20300/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20301/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20302/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20303/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20304/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20305/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20306/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20307/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20308/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20309/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20310/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20311/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20312/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20313/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20314/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20315/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20316/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20317/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20318/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20319/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20320/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20321/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20322/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20323/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20324/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20325/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20326/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20327/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20328/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20329/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20330/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20331/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20332/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20333/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20334/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20335/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20336/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20337/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20338/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20339/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20340/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20341/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20342/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20343/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20344/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20345/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20346/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20347/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20348/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20349/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20350/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20351/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20352/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20353/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/20354/environ: Permission denied
+GPU 0 memory.used=1 MiB
+gpu0 port 8001 max-num-seqs 1 pid 21978 (log /root/hw/results/serving/vllm_logs/vllm_gpu0_8001.log)
+port 8001 พร้อม
+ตรวจ GPU: nvidia-smi --query-gpu=index,memory.used --format=csv
+nginx (nginx_c1.conf) พร้อม
+{"n": 1, "run": 1, "requests": 378, "error_rate_pct": 0.0, "throughput_rps": 6.3, "pass": true, "ttft_p95_ms": 79.0, "speed_p5_tps": 72.917, "tokens_per_s": 47.55}
+{"n": 2, "run": 1, "requests": 387, "error_rate_pct": 0.0, "throughput_rps": 6.45, "pass": true, "ttft_p95_ms": 233.0, "speed_p5_tps": 72.165, "tokens_per_s": 48.6833}
+{"n": 4, "run": 1, "requests": 378, "error_rate_pct": 0.0, "throughput_rps": 6.3, "pass": true, "ttft_p95_ms": 579.0, "speed_p5_tps": 71.429, "tokens_per_s": 47.2333}
+{"n": 8, "run": 1, "requests": 385, "error_rate_pct": 0.0, "throughput_rps": 6.4167, "pass": true, "ttft_p95_ms": 1214.0, "speed_p5_tps": 71.429, "tokens_per_s": 47.5833}
+{"n": 16, "run": 1, "requests": 385, "error_rate_pct": 0.0, "throughput_rps": 6.4167, "pass": false, "ttft_p95_ms": 2444.0, "speed_p5_tps": 71.429, "tokens_per_s": 48.5833}
+{"n": 32, "run": 1, "requests": 382, "error_rate_pct": 0.0, "throughput_rps": 6.3667, "pass": false, "ttft_p95_ms": 4987.0, "speed_p5_tps": 71.429, "tokens_per_s": 48.15}
+capacity c1 = 8
+kill -9 process group 21978 (launcher pid 21978)
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/21978/environ: No such process
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22358/environ: No such process
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22359/environ: No such process
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22899/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22900/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22902/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22903/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22904/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22905/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22906/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22907/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22908/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22909/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22910/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22911/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22912/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22913/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22914/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22915/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22916/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22917/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22918/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22919/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22920/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22921/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22922/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22923/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22924/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22925/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22926/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22927/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22928/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22929/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22930/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22931/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22932/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22933/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22934/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22935/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22936/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22937/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22938/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22939/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22940/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22941/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22942/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22943/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22944/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22945/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22946/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22947/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22948/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22949/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22950/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22951/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22952/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22953/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22954/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22955/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22956/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22957/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22958/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22959/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22960/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22961/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22962/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22963/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22964/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22965/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22966/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22967/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22968/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22969/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22970/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22971/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22972/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22973/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22974/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22975/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22976/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22977/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22978/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22979/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22980/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22981/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22982/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22983/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22984/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22985/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22986/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22987/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22988/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22989/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22990/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22991/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22992/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22993/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22994/environ: Permission denied
+/root/hw/app/ai/serve/stop_replica.sh: line 22: /proc/22995/environ: Permission denied
+GPU 0 memory.used=1 MiB
+gpu0 port 8001 max-num-seqs 256 pid 23929 (log /root/hw/results/serving/vllm_logs/vllm_gpu0_8001.log)
+port 8001 พร้อม
+ตรวจ GPU: nvidia-smi --query-gpu=index,memory.used --format=csv
+nginx (nginx_c2.conf) พร้อม
+{"n": 1, "run": 1, "requests": 478, "error_rate_pct": 0.0, "throughput_rps": 7.9667, "pass": true, "ttft_p95_ms": 41.0, "speed_p5_tps": 71.429, "tokens_per_s": 60.05}
+{"n": 2, "run": 1, "requests": 856, "error_rate_pct": 0.0, "throughput_rps": 14.2667, "pass": true, "ttft_p95_ms": 52.0, "speed_p5_tps": 65.934, "tokens_per_s": 107.6333}
+{"n": 4, "run": 1, "requests": 1602, "error_rate_pct": 0.0, "throughput_rps": 26.7, "pass": true, "ttft_p95_ms": 56.0, "speed_p5_tps": 60.606, "tokens_per_s": 201.4167}
+{"n": 8, "run": 1, "requests": 2798, "error_rate_pct": 0.0, "throughput_rps": 46.6333, "pass": true, "ttft_p95_ms": 73.0, "speed_p5_tps": 51.724, "tokens_per_s": 352.3833}
+{"n": 16, "run": 1, "requests": 4290, "error_rate_pct": 0.0, "throughput_rps": 71.5, "pass": true, "ttft_p95_ms": 105.0, "speed_p5_tps": 39.216, "tokens_per_s": 539.4667}
+{"n": 32, "run": 1, "requests": 5671, "error_rate_pct": 0.0, "throughput_rps": 94.5167, "pass": true, "ttft_p95_ms": 155.0, "speed_p5_tps": 25.641, "tokens_per_s": 714.1667}
+{"n": 64, "run": 1, "requests": 6593, "error_rate_pct": 0.0, "throughput_rps": 109.8833, "pass": true, "ttft_p95_ms": 255.0, "speed_p5_tps": 15.038, "tokens_per_s": 827.4167}
+{"n": 128, "run": 1, "requests": 7093, "error_rate_pct": 0.0, "throughput_rps": 118.2167, "pass": false, "ttft_p95_ms": 483.0, "speed_p5_tps": 8.226, "tokens_per_s": 888.7833}
+{"n": 256, "run": 1, "requests": 7458, "error_rate_pct": 0.0, "throughput_rps": 124.3, "pass": false, "ttft_p95_ms": 855.0, "speed_p5_tps": 4.351, "tokens_per_s": 935.9}
+capacity c2 = 64
+port 8001 รันอยู่แล้ว (ข้าม)
+port 8002 รันอยู่แล้ว (ข้าม)
+port 8001 พร้อม
+port 8002 พร้อม
+ตรวจ GPU: nvidia-smi --query-gpu=index,memory.used --format=csv
+nginx (nginx.conf) พร้อม
+{"n": 1, "run": 1, "requests": 512, "error_rate_pct": 0.0, "throughput_rps": 8.5333, "pass": true, "ttft_p95_ms": 31.0, "speed_p5_tps": 72.165, "tokens_per_s": 64.3333}
+{"n": 2, "run": 1, "requests": 959, "error_rate_pct": 0.0, "throughput_rps": 15.9833, "pass": true, "ttft_p95_ms": 40.0, "speed_p5_tps": 70.707, "tokens_per_s": 120.3833}
+{"n": 4, "run": 1, "requests": 1724, "error_rate_pct": 0.0, "throughput_rps": 28.7333, "pass": true, "ttft_p95_ms": 53.0, "speed_p5_tps": 65.934, "tokens_per_s": 216.6833}
+{"n": 8, "run": 1, "requests": 3206, "error_rate_pct": 0.0, "throughput_rps": 53.4333, "pass": true, "ttft_p95_ms": 58.0, "speed_p5_tps": 60.606, "tokens_per_s": 402.9167}
+{"n": 16, "run": 1, "requests": 5578, "error_rate_pct": 0.0, "throughput_rps": 92.9667, "pass": true, "ttft_p95_ms": 72.0, "speed_p5_tps": 52.174, "tokens_per_s": 702.5833}
+{"n": 32, "run": 1, "requests": 8531, "error_rate_pct": 0.0, "throughput_rps": 142.1833, "pass": true, "ttft_p95_ms": 99.0, "speed_p5_tps": 38.889, "tokens_per_s": 1073.5}
+{"n": 64, "run": 1, "requests": 11216, "error_rate_pct": 0.0, "throughput_rps": 186.9333, "pass": true, "ttft_p95_ms": 165.0, "speed_p5_tps": 25.18, "tokens_per_s": 1411.2167}
+{"n": 128, "run": 1, "requests": 13058, "error_rate_pct": 0.0, "throughput_rps": 217.6333, "pass": false, "ttft_p95_ms": 245.0, "speed_p5_tps": 14.957, "tokens_per_s": 1641.7167}
+{"n": 256, "run": 1, "requests": 14181, "error_rate_pct": 0.0, "throughput_rps": 236.35, "pass": false, "ttft_p95_ms": 453.0, "speed_p5_tps": 8.186, "tokens_per_s": 1780.6667}
+capacity c3 = 64
+ความจุ c3 ดูที่ /root/hw/results/serving/summary_c3.part.json -> ใช้เป็น --capacity-c3 ใน stage failover

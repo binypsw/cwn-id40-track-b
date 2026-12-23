@@ -1,0 +1,2 @@
+{"epoch": 1, "step": 250, "macro_f1": 0.6, "recall_neg": 0.748, "accuracy_pct": 69.5, "f1_per_class": {"pos": 0.558, "neu": 0.735, "neg": 0.754, "q": 0.353}, "n": 800}
+{"epoch": 2, "step": 500, "macro_f1": 0.592, "recall_neg": 0.77, "accuracy_pct": 69.5, "f1_per_class": {"pos": 0.544, "neu": 0.73, "neg": 0.76, "q": 0.333}, "n": 800}

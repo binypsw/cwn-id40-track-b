@@ -1,0 +1,10 @@
+{
+  "n_users": 32,
+  "errors_0_30": 0,
+  "stream_broken_0_30": 0,
+  "errors_30_40": 15,
+  "stream_broken_30_40": 13,
+  "errors_40_90": 0,
+  "stream_broken_40_90": 0,
+  "pass": true
+}

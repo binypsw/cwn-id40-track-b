@@ -1,0 +1,71 @@
+{
+  "capacity": 8,
+  "levels": [
+    {
+      "n": 1,
+      "run": 1,
+      "requests": 378,
+      "error_rate_pct": 0.0,
+      "throughput_rps": 6.3,
+      "pass": true,
+      "ttft_p95_ms": 79.0,
+      "speed_p5_tps": 72.917,
+      "tokens_per_s": 47.55
+    },
+    {
+      "n": 2,
+      "run": 1,
+      "requests": 387,
+      "error_rate_pct": 0.0,
+      "throughput_rps": 6.45,
+      "pass": true,
+      "ttft_p95_ms": 233.0,
+      "speed_p5_tps": 72.165,
+      "tokens_per_s": 48.6833
+    },
+    {
+      "n": 4,
+      "run": 1,
+      "requests": 378,
+      "error_rate_pct": 0.0,
+      "throughput_rps": 6.3,
+      "pass": true,
+      "ttft_p95_ms": 579.0,
+      "speed_p5_tps": 71.429,
+      "tokens_per_s": 47.2333
+    },
+    {
+      "n": 8,
+      "run": 1,
+      "requests": 385,
+      "error_rate_pct": 0.0,
+      "throughput_rps": 6.4167,
+      "pass": true,
+      "ttft_p95_ms": 1214.0,
+      "speed_p5_tps": 71.429,
+      "tokens_per_s": 47.5833
+    },
+    {
+      "n": 16,
+      "run": 1,
+      "requests": 385,
+      "error_rate_pct": 0.0,
+      "throughput_rps": 6.4167,
+      "pass": false,
+      "ttft_p95_ms": 2444.0,
+      "speed_p5_tps": 71.429,
+      "tokens_per_s": 48.5833
+    },
+    {
+      "n": 32,
+      "run": 1,
+      "requests": 382,
+      "error_rate_pct": 0.0,
+      "throughput_rps": 6.3667,
+      "pass": false,
+      "ttft_p95_ms": 4987.0,
+      "speed_p5_tps": 71.429,
+      "tokens_per_s": 48.15
+    }
+  ]
+}
