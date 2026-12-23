@@ -14,7 +14,7 @@
 | ความจุ Serving (SLO p95 TTFT ≤ 2,000 ms · p5 speed ≥ 15.0 · error < 1%) | c1 = **8** · c2 = **32** · c3 = **64** · c2 ÷ c1 = **4.00** · c3 ÷ c2 = **2.00** · error 0% ทุกขั้น | `results/serving/SERVING.md` · `summary.json` |
 | Failover (32 ผู้ใช้ · หยุด GPU 1 ที่ t0+30.001 วินาที) | error [0,30) = 0 · [30,40) = 16 (stream ขาด 12) · [40,90) = 0 → **ผ่าน** | `results/serving/failover_timeline.json` · `SERVING.md` ข้อ 5 |
 | E2E บน GPU (10 รายการ) | request_id **10/10 พบ** ใน `nginx_access.log` · ทั้ง 2 กลุ่ม GPU (5 + 5) | `results/deploy/E2E.md` |
-| ค่าเช่า GPU | **$1.26** ตามหน้า Billing (รายงานโดยผู้สอบ · ไม่มีไฟล์ยืนยัน) · คำนวณจากราคา × เวลา ≈ $1.204 · **ยังไม่มี `vast_billing.csv`** | `results/cost.md` |
+| ค่าเช่า GPU | **$1.285** ตาม `vast_billing.csv` (หน้า Billing ที่ 07:49Z แสดง $1.26 · บิลออกช้า) · คำนวณจากราคา × เวลา ≈ $1.204 · **มี `vast_billing.csv` แล้ว (push `evidence-live`)** | `results/cost.md` |
 | ทีม AI (`dag-planner` + `agent-team`) | **ไม่ได้รัน** · ไม่มี ledger / `REPORT.md` / `gantt-actual.png` | ข้อ 5.8 |
 
 ### ข้อสรุปว่าส่งมอบได้หรือไม่ (ตาม Exit Criteria ใน `test/TEST-PLAN.md` §6)
@@ -134,9 +134,9 @@ system prompt ที่ใช้ทั้งเทรน · eval · loadgen ค�
 - สแกนทั้ง `cwn-id40-track-b` (812 ไฟล์ · ข้ามไฟล์ไบนารี 471) และประวัติ git (1 commit) ด้วยรูปแบบ `github_pat_` · `ghp_` · `hf_…` · `sk-` · สตริง 48 ตัวฐาน 16 · `Bearer <token>` · `AI_API_KEY=<ค่า>` · private key · ไฟล์ `.env`/`vast_state`: **พบค่าลับจริงเพียงไฟล์เดียวคือ `hw/app/.env`** (ค่า `AI_API_KEY` ชั่วคราว) ซึ่งถูก `.gitignore` (บรรทัด `.env`) · ไม่ถูก stage · ไม่เคยอยู่ใน commit · ต้องลบไฟล์นี้ก่อนส่ง · ที่เหลือเป็นข้อความตัวอย่าง (`github_pat_...` / `hf_` ใน `RUNBOOK.md`) หรือ sha256 ที่ไม่ใช่ความลับ · ไฟล์ที่ commit ของ NGINX ใช้ `Bearer <AI_API_KEY>` เป็นตัวแทนค่า
 - ข้อความชุดลับ (`hidden_eval/`) ถูกใช้บนเครื่องเช่าเท่านั้น · **ผู้ช่วย AI ที่เขียน COMPARE/SERVING/E2E/DELIVERY ของแทร็ก B ไม่ได้เปิดอ่านข้อความชุดลับ** (ใช้เฉพาะ `id` · ป้ายที่ตอบ · ตัวเลขใน summary) · ตรวจไม่ได้ว่าในช่วงทำงานอื่นของโปรเจกต์ (เช่น ก่อนเช่าเครื่อง/dry-run) มีการเปิดชุดลับของแทร็ก B หรือไม่ · **ไม่ทราบ**
 
-### 5.10 `vast_billing.csv` ยังไม่มี
+### 5.10 `vast_billing.csv` (export แล้ว · ผลรวม $1.285 ตรง cost.md)
 
-ต้อง export จากหน้า Billing ของ Vast.ai หลังลบเครื่อง 1–24 ชั่วโมง (ขั้นที่ 7 ลำดับ 5) แล้ว push ขึ้น `evidence-live` · ผลต่อ: E1a (K12 · `cost.md` ต้องต่างจาก CSV ≤ 1%) ยังตรวจไม่ได้ · `results/cost.md` ใช้ยอดที่รายงานจากหน้า Billing ($1.26) ชั่วคราว
+export จากหน้า Billing ของ Vast.ai หลังลบเครื่อง ≈ 1 ชม. (2026-12-23 ราว 08:5xZ) กรองแถว instance 67457698 แล้ว push ขึ้น `evidence-live` (ผลรวม $1.285 = cost.md) · ผลต่อ: E1a (K12 · `cost.md` ต้องต่างจาก CSV ≤ 1%) ยังตรวจไม่ได้ · `results/cost.md` ใช้ยอดที่รายงานจากหน้า Billing ($1.26) ชั่วคราว
 
 ### 5.11 สิ่งที่ไม่ได้รันหรือไม่ได้ตรวจในรอบนี้
 
